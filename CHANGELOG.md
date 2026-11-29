@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ### Fixed
 
+- Make the text panel's preview and editing modes clearer and let Delete open the same block deletion confirmation as Backspace.
 - Render Markdown tables in text blocks and AI conversations with visible cell borders and horizontal scrolling for wide tables.
 - Fix Markdown formatting in new and saved AI replies containing a mixture of real and escaped line breaks while preserving code examples, and remove excessive spacing between rendered Markdown elements.
 

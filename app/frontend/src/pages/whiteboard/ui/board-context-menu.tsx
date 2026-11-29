@@ -33,7 +33,7 @@ export function BoardContextMenu({
     if (!position) return null;
     const menuLabel = widgetId ? "Block actions" : "Selection actions";
 
-    // Goes through onDelete, like the Backspace shortcut.
+    // Goes through onDelete, like the keyboard shortcuts.
     const deleteSelection = () =>
         void deleteElements({
             nodes: getNodes().filter((node) => node.selected),

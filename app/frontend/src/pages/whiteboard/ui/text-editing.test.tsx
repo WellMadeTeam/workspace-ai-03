@@ -83,6 +83,13 @@ async function edit(field: HTMLTextAreaElement, value: string, caret: number) {
 describe.each(["board", "side panel"])("text editing in the %s", (editor) => {
     let field: HTMLTextAreaElement;
 
+    const panelButton = (label: string) =>
+        Array.from(
+            container.querySelectorAll<HTMLButtonElement>(
+                '[role="complementary"] header button',
+            ),
+        ).find((button) => button.textContent === label)!;
+
     const startEditing = async () => {
         await act(async () => {
             if (editor === "board") {
@@ -94,11 +101,7 @@ describe.each(["board", "side panel"])("text editing in the %s", (editor) => {
                         new MouseEvent("dblclick", { bubbles: true }),
                     );
             } else {
-                container
-                    .querySelector<HTMLButtonElement>(
-                        '[aria-label="Edit text"]',
-                    )!
-                    .click();
+                panelButton("Edit text").click();
             }
         });
         field = container.querySelector<HTMLTextAreaElement>(
@@ -107,7 +110,7 @@ describe.each(["board", "side panel"])("text editing in the %s", (editor) => {
                 : '[role="complementary"] textarea',
         )!;
         expect(field).toBeTruthy();
-        field.focus();
+        expect(document.activeElement).toBe(field);
     };
 
     beforeEach(async () => {
@@ -176,12 +179,7 @@ describe.each(["board", "side panel"])("text editing in the %s", (editor) => {
     it("opens the latest shared text after an update in preview mode", async () => {
         await act(async () => {
             if (editor === "board") field.blur();
-            else
-                container
-                    .querySelector<HTMLButtonElement>(
-                        '[aria-label="Preview text"]',
-                    )!
-                    .click();
+            else panelButton("Show preview").click();
         });
         await act(async () => receiveContent("shared **note**"));
         expect(contents()).toEqual(["shared note", "shared note"]);

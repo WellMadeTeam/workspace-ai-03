@@ -188,7 +188,7 @@ export function WhiteboardPage() {
             target_widget_id: target,
         });
 
-    // Called for the context menu's Delete and the Backspace shortcut alike.
+    // Called for both keyboard shortcuts and the context menu's Delete.
     // `edges` also holds the connections of the deleted blocks, which the
     // server deletes together with the blocks.
     const onDelete: OnDelete<WidgetNode, ConnectionEdge> = ({
@@ -224,6 +224,7 @@ export function WhiteboardPage() {
                     onNodeDragStop={onNodeDragStop}
                     isValidConnection={isValidConnection}
                     onConnect={onConnect}
+                    deleteKeyCode={["Backspace", "Delete"]}
                     onDelete={onDelete}
                     onBeforeDelete={onBeforeDelete}
                     onNodeContextMenu={contextMenu.onNodeContextMenu}
