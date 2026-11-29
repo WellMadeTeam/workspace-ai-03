@@ -195,6 +195,7 @@ The customer can check the shared board's main journeys after small fixes, with 
 - **Due:** 2026-11-29
 - **Sprint Backlog:** [the issues scheduled into SPRINT-09](https://github.com/WellMadeTeam/workspace-ai-03/milestone/9)
 - **Planned Velocity:** 0
+- **Actual Velocity:** 0; no feature stories were selected, and unfinished tasks #433, #391, and #405 returned to the unscheduled product backlog for consideration during SPRINT-10 planning as recorded in the [retrospective](../reports/week-09/sprint-retrospective.md).
 
 This task sprint selects no feature stories, so planned story points total 0.
 Fix the customer-reported Markdown defect, the carried diagram-discovery issue, and small reproducible interaction defects from UT-01.
@@ -216,6 +217,8 @@ After review and rework, publish REL-09 and record checked QRs and UATs.
 Complete the Week 9 report, retrospective, AI usage, and private submission from merged evidence.
 Address carried process actions in the retrospective.
 At close, record actual velocity, return unfinished issues to the unscheduled backlog, clear ownership and assignees, and retain priorities.
+For this closeout, #433, #391, and #405 return to the unscheduled product backlog; all other Sprint 9 tasks are treated as closed.
+These three issues are candidates for SPRINT-10 planning, when selection sets the milestone and ownership together.
 
 #### REL-09
 
@@ -224,6 +227,9 @@ At close, record actual velocity, return unfinished issues to the unscheduled ba
 Provisional goal: The customer can take over the released shared board with checked core journeys, setup instructions, and known limitations.
 
 - **Due:** 2026-12-06
+
+Consider the unscheduled Sprint 9 issues #433 (presentation deck and timed rehearsal), #391 (full usability-results review and earlier action points), and #405 (diagram discovery and its unaided staging recheck) during SPRINT-10 planning.
+They remain in the product backlog without milestone, Responsible, Accountable, or assignees until selected; their priorities are retained.
 
 #### REL-10
 
