@@ -24,6 +24,7 @@ nav:
   - Observability: observability.md
   - Product vision: product-vision.md
   - Features: features.md
+  - User acceptance tests: user-acceptance-tests.md
   - Usability tests:
       - Index: usability-tests/README.md
       - UT-01: usability-tests/ut-01/README.md
