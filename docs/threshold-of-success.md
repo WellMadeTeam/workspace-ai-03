@@ -12,8 +12,10 @@ The customer accepts the core flow, where a team member puts a query and its res
 
 Per `CON-03` of the product vision, 10 simultaneous clients edit one board for 30 minutes with no update lost and each change visible to the other clients within 2 s, by the end of Week 7.
 
-- **Status:** Open
+- **Status:** Missed
 - **Measure:** a repeatable test, a script or a recorded session, of 10 clients on one board for 30 minutes showing 0 lost updates and every change visible to the other clients within 2 s, with its results linked from the Week 7 report, by the end of Week 7.
+- **Outcome:** the Week 7 deadline passed without meeting the measure; the [late synchronization run](../reports/week-08/qr-01-qrt-01.md) recorded 12 query-message reads above two seconds and none lost.
+  The [Week 9 evidence review](../reports/week-09/README.md#threshold-review) settles the goal against its original measure without claiming a customer review.
 
 ## TOS-03
 
