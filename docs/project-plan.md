@@ -219,6 +219,19 @@ At close, record actual velocity, return unfinished issues to the unscheduled ba
 
 #### REL-09
 
+- **Released:** [v0.5.2](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.2) on 2026-11-29.
+- **Checked QRs:**
+  - [QR-02](quality-requirements/qr/QR-02.md)
+  - [QR-04](quality-requirements/qr/QR-04.md)
+  - [QR-05](quality-requirements/qr/QR-05.md)
+
+The result and the last check of each test are in the [Quality Requirement Testing Plan](#quality-requirement-testing-plan).
+
+- **Checked UATs:** None recorded for SPRINT-09.
+
+No customer-observed UAT run or UAT-reviewed build is recorded.
+The released build is `32b15b5eb21d5308b863a9d360896502873299a2`; the Week 09 report will supply the review details and evidence.
+
 ### SPRINT-10
 
 Provisional goal: The customer can take over the released shared board with checked core journeys, setup instructions, and known limitations.
