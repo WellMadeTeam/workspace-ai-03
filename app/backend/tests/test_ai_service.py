@@ -133,6 +133,23 @@ class AiServiceTests(unittest.TestCase):
         expected = '```mermaid\nflowchart TD\nA["First\\nSecond"] --> B\n```'
         self.assertEqual(ai_service.unescape_line_breaks(answer), expected)
 
+    def test_encoded_python_comments_do_not_open_string_literals(self):
+        examples = [
+            ["# don't forget", r"print('a\nb')"],
+            ['# Say "hello"; don\'t forget', r"print('a\nb\tc')"],
+            [r"print('a\nb')  # don't forget", r'print("c\nd")'],
+            ["# don't forget", '# another "quote', r"print('a\nb')"],
+            [r'print("# not a comment\na")', r"print('b\nc')"],
+            ['print("""# don\'t forget\\na""")', r"print('b\nc')"],
+        ]
+        for fence in ("```", "~~~"):
+            for separator in (r"\n", r"\r\n"):
+                for lines in examples:
+                    with self.subTest(fence=fence, separator=separator, lines=lines):
+                        answer = separator.join([fence + "python", *lines, fence])
+                        expected = "\n".join([fence + "python", *lines, fence])
+                        self.assertEqual(ai_service.unescape_line_breaks(answer), expected)
+
     def test_real_fences_can_close_with_a_longer_marker(self):
         for marker in ("`", "~"):
             with self.subTest(marker=marker):

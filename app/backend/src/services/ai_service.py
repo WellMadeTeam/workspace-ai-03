@@ -46,7 +46,7 @@ RESPONSE_FORMAT = {
 _REPLY_TOKENS = re.compile(
     r"(?P<block>(?:^|(?<=\\n)) {0,3}"
     r"(?P<fence>(?P<marker>`|~)(?P=marker){2,})"
-    r"[^`\r\n]*?(?:(?P<encoded>\\r\\n|\\n)|\r?\n)"
+    r"(?P<language>[^`\r\n]*?)(?:(?P<encoded>\\r\\n|\\n)|\r?\n)"
     r"(?P<code>.*?)(?:(?(encoded)(?:^|(?<=\\n))|^) {0,3}(?P=fence)(?P=marker)*[ \t]*"
     r"(?=\r?\n|\\r\\n|\\n|$)|\Z))"
     r"|(?P<inline>(?<!`)(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`))"
@@ -61,10 +61,16 @@ _ENCODED_CODE_TOKENS = re.compile(
     r"(?:\\.|(?!(?P=quote))[\s\S])*?(?P=quote)"
     r"|(?P<break>\\r\\n|\\n)|(?P<tab>\\t)"
 )
+# Python comments end at the next logical line boundary. Quotes inside them
+# are comment text, while a # inside an earlier string stays in that string.
+_ENCODED_PYTHON_TOKENS = re.compile(
+    r"(?P<comment>\#[^\r\n]*?)(?=\\r\\n|\\n|\r?\n|$)|"
+    + _ENCODED_CODE_TOKENS.pattern
+)
 
 
 def _decode_code_token(match: re.Match[str]) -> str:
-    if match["quote"]:
+    if match.lastgroup in {"quote", "comment"}:
         return match[0]
     return "\n" if match["break"] else "\t"
 
@@ -88,9 +94,14 @@ def unescape_line_breaks(answer: str) -> str:
             # escapes inside quoted literals and Mermaid labels verbatim.
             start = match.start("code") - match.start()
             end = match.end("code") - match.start()
+            tokens = (
+                _ENCODED_PYTHON_TOKENS
+                if match["language"].strip().lower() in {"python", "python3", "py"}
+                else _ENCODED_CODE_TOKENS
+            )
             return (
                 match[0][:start].replace("\\r\\n", "\n").replace("\\n", "\n")
-                + _ENCODED_CODE_TOKENS.sub(_decode_code_token, match["code"])
+                + tokens.sub(_decode_code_token, match["code"])
                 + match[0][end:]
             )
         return match[0]
