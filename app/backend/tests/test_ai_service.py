@@ -113,6 +113,26 @@ class AiServiceTests(unittest.TestCase):
         expected = '# Heading\n\n```mermaid\nA --> B\n```\nDone'
         self.assertEqual(ai_service.unescape_line_breaks(answer), expected)
 
+    def test_encoded_fences_preserve_quoted_code_escapes(self):
+        literals = [
+            r'print("a\nb")',
+            r"print('a\nb\tc\r\nd')",
+            r'print("say \"hello\"\nnext")',
+            'print("""a"b\\nc""")',
+        ]
+        for fence in ("```", "~~~"):
+            for separator in (r"\n", r"\r\n"):
+                for literal in literals:
+                    with self.subTest(fence=fence, separator=separator, literal=literal):
+                        answer = separator.join([fence + "python", literal, "print(1)", fence])
+                        expected = "\n".join([fence + "python", literal, "print(1)", fence])
+                        self.assertEqual(ai_service.unescape_line_breaks(answer), expected)
+
+    def test_encoded_mermaid_preserves_escapes_in_labels(self):
+        answer = r'```mermaid\nflowchart TD\nA["First\nSecond"] --> B\n```'
+        expected = '```mermaid\nflowchart TD\nA["First\\nSecond"] --> B\n```'
+        self.assertEqual(ai_service.unescape_line_breaks(answer), expected)
+
     def test_real_fences_can_close_with_a_longer_marker(self):
         for marker in ("`", "~"):
             with self.subTest(marker=marker):

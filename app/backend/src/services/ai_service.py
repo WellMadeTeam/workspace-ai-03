@@ -47,12 +47,26 @@ _REPLY_TOKENS = re.compile(
     r"(?P<block>(?:^|(?<=\\n)) {0,3}"
     r"(?P<fence>(?P<marker>`|~)(?P=marker){2,})"
     r"[^`\r\n]*?(?:(?P<encoded>\\r\\n|\\n)|\r?\n)"
-    r".*?(?:(?(encoded)(?:^|(?<=\\n))|^) {0,3}(?P=fence)(?P=marker)*[ \t]*"
+    r"(?P<code>.*?)(?:(?(encoded)(?:^|(?<=\\n))|^) {0,3}(?P=fence)(?P=marker)*[ \t]*"
     r"(?=\r?\n|\\r\\n|\\n|$)|\Z))"
     r"|(?P<inline>(?<!`)(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`))"
     r"|(?P<break>\\r\\n|\\n)",
     re.MULTILINE | re.DOTALL,
 )
+
+
+# Quoted code literals take precedence over encoded structural whitespace.
+_ENCODED_CODE_TOKENS = re.compile(
+    r"(?P<quote>\"\"\"|'''|[\"'`])"
+    r"(?:\\.|(?!(?P=quote))[\s\S])*?(?P=quote)"
+    r"|(?P<break>\\r\\n|\\n)|(?P<tab>\\t)"
+)
+
+
+def _decode_code_token(match: re.Match[str]) -> str:
+    if match["quote"]:
+        return match[0]
+    return "\n" if match["break"] else "\t"
 
 
 def unescape_line_breaks(answer: str) -> str:
@@ -70,10 +84,14 @@ def unescape_line_breaks(answer: str) -> str:
         if match["break"]:
             return "\n"
         if match["encoded"]:
-            # Older replies encode entire fences, including Mermaid diagrams.
+            # Decode the fence opener and structural code separators, keeping
+            # escapes inside quoted literals and Mermaid labels verbatim.
+            start = match.start("code") - match.start()
+            end = match.end("code") - match.start()
             return (
-                match[0].replace("\\r\\n", "\n")
-                .replace("\\n", "\n").replace("\\t", "\t")
+                match[0][:start].replace("\\r\\n", "\n").replace("\\n", "\n")
+                + _ENCODED_CODE_TOKENS.sub(_decode_code_token, match["code"])
+                + match[0][end:]
             )
         return match[0]
 
