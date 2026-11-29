@@ -4,6 +4,9 @@ Workspace for AI collaboration, team `workspace-ai-03` (WellMadeTeam).
 This report covers SPRINT-08, due 21 November 2026, and its late closeout on 22 November, against repository revision `3571501984a35da7c4638ffe34639219cb9f7e7c`.
 Teams of software developers and architects need a shared board to preserve and reuse LLM queries and replies instead of passing them through messengers.
 
+On 2026-11-29, the member supplied the customer-meeting transcript and requested an evidence correction.
+The [sanitized transcript](meeting-transcript.md) is now available, and the [corrected meeting report](meeting-report.md) records the date, approximate duration, and [DEC-053–DEC-056](../../docs/decisions.md#dec-053).
+
 ## Summary
 
 [UT-01](../../docs/usability-tests/ut-01/results.md) records three counted participant sessions in one shared-board team run on 19 November.
@@ -130,7 +133,7 @@ Missing Week 08 measurements remain study limitations, not tasks to reconstruct 
 | Week 7 open questions | [reports/week-08/meeting-report.md#previous-open-questions](meeting-report.md#previous-open-questions) |
 | Sprint Review | [reports/week-08/meeting-report.md](meeting-report.md) was completed this week from the brief account; the full results review is carried into SPRINT-09 under #391. |
 | Meeting script | [reports/week-08/meeting-script.md](meeting-script.md) |
-| Meeting transcript | Receipt and publication of the permitted transcript are carried into SPRINT-09 under #391 because Customer had not supplied it; no `reports/week-08/meeting-transcript.md` is present. |
+| Meeting transcript | [reports/week-08/meeting-transcript.md](meeting-transcript.md), supplied and sanitized in the 2026-11-29 evidence correction; publication was previously permitted. |
 | Week 9 handoff | [reports/week-08/README.md#week-9-handoff](#week-9-handoff) |
 
 ## Contribution

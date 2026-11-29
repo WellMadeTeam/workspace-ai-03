@@ -519,3 +519,43 @@ Avoid phrasing non-functional requirements as user stories
 - **Made by:** Customer
 - **Source:** [the Week 7 meeting](../reports/week-07/meeting-report.md)
 - **Why:** customers find it confusing when technical stability guarantees (like "analytics doesn't crash the app") are presented as functional user stories; these should be documented as quality attributes or regression tests instead.
+
+## DEC-053
+
+Run the usability test and aim to obtain its results during SPRINT-08.
+
+- **Status:** Active
+- **Date:** 2026-11-19
+- **Made by:** Team, not contested
+- **Source:** [the Week 8 meeting](../reports/week-08/meeting-report.md)
+- **Why:** The reviewed procedure covered consent, event-planning brainstorming, context reuse, a diagram task, SUS, and open-ended feedback; the team planned to recruit after the lecture on 19 November and retry recruitment if nobody came, while aiming to finish that week.
+
+## DEC-054
+
+Defer additional image work until after the usability test.
+
+- **Status:** Active
+- **Date:** 2026-11-19
+- **Made by:** Team, not contested
+- **Source:** [the Week 8 meeting](../reports/week-08/meeting-report.md)
+- **Why:** The team explicitly chose not to pursue additional image work because it could introduce problems during the usability test, and Customer agreed; this confirms the study-first direction of [DEC-050](#dec-050), without removing existing image blocks.
+
+## DEC-055
+
+Fix the escaped-Markdown rendering defect in US-19.
+
+- **Status:** Active
+- **Date:** 2026-11-19
+- **Made by:** Team, not contested
+- **Source:** [the Week 8 meeting](../reports/week-08/meeting-report.md)
+- **Why:** Customer requested an LLM explanation of commonly used Markdown, which broke the rendering when Markdown was escaped; a pizza-dough recipe rendered successfully, and danmaninc committed to noting and fixing the corner case, without an explicit story acceptance or rejection against numbered criteria.
+
+## DEC-056
+
+Support copying AI and text blocks, with copied AI conversations continuing independently.
+
+- **Status:** Active
+- **Date:** 2026-11-19
+- **Made by:** Customer
+- **Source:** [the Week 8 meeting](../reports/week-08/meeting-report.md)
+- **Why:** danmaninc described Ctrl+C and Ctrl+V duplication preserving an AI conversation so the copy could diverge from the original, and said it also applied to text blocks; Customer endorsed this behavior as a useful feature, without a formal story acceptance verdict.
