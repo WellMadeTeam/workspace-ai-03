@@ -1,4 +1,5 @@
 import json
+import re
 
 from groq import Groq
 
@@ -40,19 +41,72 @@ RESPONSE_FORMAT = {
 }
 
 
+# Match code before escaped breaks, so code examples keep their literal escapes.
+# Fences open a logical line (real or escaped); inline spans use equal tick runs.
+_REPLY_TOKENS = re.compile(
+    r"(?P<block>(?:^|(?<=\\n)) {0,3}"
+    r"(?P<fence>(?P<marker>`|~)(?P=marker){2,})"
+    r"(?P<language>[^`\r\n]*?)(?:(?P<encoded>\\r\\n|\\n)|\r?\n)"
+    r"(?P<code>.*?)(?:(?(encoded)(?:^|(?<=\\n))|^) {0,3}(?P=fence)(?P=marker)*[ \t]*"
+    r"(?=\r?\n|\\r\\n|\\n|$)|\Z))"
+    r"|(?P<inline>(?<!`)(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`))"
+    r"|(?P<break>\\r\\n|\\n)",
+    re.MULTILINE | re.DOTALL,
+)
+
+
+# Quoted code literals take precedence over encoded structural whitespace.
+_ENCODED_CODE_TOKENS = re.compile(
+    r"(?P<quote>\"\"\"|'''|[\"'`])"
+    r"(?:\\.|(?!(?P=quote))[\s\S])*?(?P=quote)"
+    r"|(?P<break>\\r\\n|\\n)|(?P<tab>\\t)"
+)
+# Python comments end at the next logical line boundary. Quotes inside them
+# are comment text, while a # inside an earlier string stays in that string.
+_ENCODED_PYTHON_TOKENS = re.compile(
+    r"(?P<comment>\#[^\r\n]*?)(?=\\r\\n|\\n|\r?\n|$)|"
+    + _ENCODED_CODE_TOKENS.pattern
+)
+
+
+def _decode_code_token(match: re.Match[str]) -> str:
+    if match.lastgroup in {"quote", "comment"}:
+        return match[0]
+    return "\n" if match["break"] else "\t"
+
+
 def unescape_line_breaks(answer: str) -> str:
-    # The model sometimes escapes the line breaks in its JSON twice, so the
-    # answer holds a backslash and an "n" instead of each line break, and a
-    # Mermaid fence never starts a line. An answer that has real line breaks
-    # is left alone, as any escaped one in it is meant, such as in code.
-    if "\n" in answer or "\\n" not in answer:
+    # A lone escape in ordinary mixed text may be intentional code. Repair
+    # mixed replies only when escaped breaks introduce Markdown or blank lines.
+    if "\\n" not in answer:
+        return answer
+    if "\n" in answer and not re.search(
+        r"\\(?:r\\)?n(?:[ \t]*\\(?:r\\)?n|[ \t]*(?:#{1,6} |[-+*>] |\d+[.)] |```|~~~))",
+        answer,
+    ):
         return answer
 
-    return (
-        answer.replace("\\r\\n", "\n")
-        .replace("\\n", "\n")
-        .replace("\\t", "\t")
-    )
+    def replace(match: re.Match[str]) -> str:
+        if match["break"]:
+            return "\n"
+        if match["encoded"]:
+            # Decode the fence opener and structural code separators, keeping
+            # escapes inside quoted literals and Mermaid labels verbatim.
+            start = match.start("code") - match.start()
+            end = match.end("code") - match.start()
+            tokens = (
+                _ENCODED_PYTHON_TOKENS
+                if match["language"].strip().lower() in {"python", "python3", "py"}
+                else _ENCODED_CODE_TOKENS
+            )
+            return (
+                match[0][:start].replace("\\r\\n", "\n").replace("\\n", "\n")
+                + tokens.sub(_decode_code_token, match["code"])
+                + match[0][end:]
+            )
+        return match[0]
+
+    return _REPLY_TOKENS.sub(replace, answer)
 
 
 def generate_reply(messages: list[dict[str, str]]) -> tuple[str, list[str]]:

@@ -6,6 +6,8 @@
 
 ## What we used them for
 
+- Format the #391 transcript, reconcile the meeting records, and audit Week 7 action evidence.
+
 - Prepare and update the Week 08 report for #418 from public repository and GitHub evidence, then prepare its commit and pull request and address review corrections to the closeout state, evidence links, and deviations.
   Use sanitized public study records and the public configuration plan/evaluation; no private notes or raw recordings were supplied for this report work.
 
@@ -36,6 +38,8 @@
 - Prepare the retrospective and sprint closure in [PR #417](https://github.com/WellMadeTeam/workspace-ai-03/pull/417), record actual velocity of 0, and carry unfinished tasks into SPRINT-09.
 
 ## What we did with the output
+
+- Check the transcript against the source and course rules; retain uncertain wording and missing meeting evidence.
 
 - Kept the Week 07 sections, added the required disclosure sections, and checked Markdown formatting.
 - Checked the sprint plan against Assignment 8 and user clarifications; comparing the rules with the backlog identified duplicate tasks.
@@ -100,7 +104,7 @@
   Kept #405’s REL-08 inclusion conditional on completion and verification, with unfinished work to move to SPRINT-09 at sprint close and its actual reason recorded in the report.
 - Removed operating-system details the member could not confirm and unnecessary changes to an existing pre-session verification record.
 - Did not invent missing questionnaire answers, task durations, independent team attempts, participant attribution, or product commitments; retained the merged triage decisions when resolving conflicts.
-- For #391, no meeting recording or transcript was supplied, and no transcript, quotation, usability result, missing action outcome, or decision identifier was generated.
+- For the initial #391 draft, no meeting recording or transcript was supplied, and no transcript, quotation, usability result, missing action outcome, or decision identifier was generated.
   The script’s suggested questions and timeboxes are generated structure rather than recovered meeting evidence; missing metadata and unconfirmed follow-ups remain explicit.
 
 - For PART-11, no additional participant session, deployed performance test, product fix, or workaround was generated or claimed by the agent.

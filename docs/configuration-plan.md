@@ -186,6 +186,7 @@ Frontend dependency and build configuration.
 - **Owner:** The frontend maintainer.
 - **Where:** [app/frontend/package.json](https://github.com/WellMadeTeam/workspace-ai-03/blob/main/app/frontend/package.json), with its npm lockfile, tool configuration, and [Dockerfile](https://github.com/WellMadeTeam/workspace-ai-03/blob/main/app/frontend/Dockerfile).
 - **Connections:** `reads` `app/frontend/package-lock.json`: `npm ci` uses its resolved versions; a manifest mismatch stops installation.
+  `reads` `react-markdown` and `remark-gfm` from the manifest: the shared Markdown renderer uses the GFM plugin for tables; removing it displays table source as plain text.
   `produces` the frontend image read by [CFG-09](#cfg-09): the current Dockerfile builds with `node:26-alpine` and serves through `nginx:1.31-alpine`; an incompatible base image prevents building or serving the board.
   `reads` the TypeScript, Vite, Vitest, oxlint, oxfmt, and Steiger configurations beside the manifest: removing one can change the build, test discovery, formatting, or FSD import checks.
 - **What good looks like:** Install from the committed lockfile and keep documented builds repeatable under [Setup And Run Instructions](https://github.com/inno-itpd/itpd/blob/main/requirements/repository-requirements.md#setup-and-run-instructions) and [Continuous Integration](https://github.com/inno-itpd/itpd/blob/main/requirements/repository-requirements.md#continuous-integration).

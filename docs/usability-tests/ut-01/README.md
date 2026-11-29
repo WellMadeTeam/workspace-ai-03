@@ -8,6 +8,8 @@ The participant sessions took place during SPRINT-08.
 The team confirmed the remaining eligibility checks on 2026-11-22, establishing three counted participant sessions in one team run; see the [confirmation summary](sessions/README.md#eligibility-consent-and-capture-confirmation).
 The sanitized session notes must record their dates and evidence; the run sprint does not establish eligibility, a completed analysis, or a QR/QRT verdict.
 
+The [Week 8 meeting decision, DEC-053](../../decisions.md#dec-053), confirmed the plan to run this test and aim to obtain results during SPRINT-08.
+
 ## Goal
 
 Verify whether, and to what degree, a shared board solves the problem of teams losing context when they share LLM queries and results.
