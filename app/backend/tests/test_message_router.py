@@ -106,6 +106,34 @@ class MessageRouterTests(unittest.TestCase):
         )
         generate_reply.assert_called_once()
 
+    def test_saved_ai_replies_are_normalized_without_changing_storage(self):
+        malformed = '# Heading\\n\\n1. One\n2. Two\\n3. Three'
+        code = '# Example\\n\\n```python\nprint("a\\nb")\n```'
+        self.add_messages(
+            self.widget_id,
+            ("user", malformed),
+            ("ai", malformed),
+            ("ai", code),
+            ("system", malformed),
+        )
+
+        response = self.client.get(
+            "/messages", params={"widgetId": str(self.widget_id)},
+        )
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            [message["content"] for message in response.json()["items"]],
+            [malformed, '# Heading\n\n1. One\n2. Two\n3. Three',
+             '# Example\n\n```python\nprint("a\\nb")\n```', malformed],
+        )
+        with self.session_factory() as db:
+            stored = db.scalars(select(Message).order_by(Message.created_at, Message.id)).all()
+            self.assertEqual(
+                [message.content for message in stored],
+                [malformed, malformed, code, malformed],
+            )
+
     def add_widget(self, widget_type, content=None):
         with self.session_factory() as db:
             widget = Widget(

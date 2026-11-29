@@ -1,4 +1,5 @@
 import json
+import re
 
 from groq import Groq
 
@@ -40,19 +41,43 @@ RESPONSE_FORMAT = {
 }
 
 
+# Match code before escaped breaks, so code examples keep their literal escapes.
+# Fences open a logical line (real or escaped); inline spans use equal tick runs.
+_REPLY_TOKENS = re.compile(
+    r"(?P<block>(?:^|(?<=\\n)) {0,3}"
+    r"(?P<fence>(?P<marker>`|~)(?P=marker){2,})"
+    r"[^`\r\n]*?(?:(?P<encoded>\\r\\n|\\n)|\r?\n)"
+    r".*?(?:(?(encoded)(?:^|(?<=\\n))|^) {0,3}(?P=fence)(?P=marker)*[ \t]*"
+    r"(?=\r?\n|\\r\\n|\\n|$)|\Z))"
+    r"|(?P<inline>(?<!`)(?P<ticks>`+)(?!`).*?(?<!`)(?P=ticks)(?!`))"
+    r"|(?P<break>\\r\\n|\\n)",
+    re.MULTILINE | re.DOTALL,
+)
+
+
 def unescape_line_breaks(answer: str) -> str:
-    # The model sometimes escapes the line breaks in its JSON twice, so the
-    # answer holds a backslash and an "n" instead of each line break, and a
-    # Mermaid fence never starts a line. An answer that has real line breaks
-    # is left alone, as any escaped one in it is meant, such as in code.
-    if "\n" in answer or "\\n" not in answer:
+    # A lone escape in ordinary mixed text may be intentional code. Repair
+    # mixed replies only when escaped breaks introduce Markdown or blank lines.
+    if "\\n" not in answer:
+        return answer
+    if "\n" in answer and not re.search(
+        r"\\(?:r\\)?n(?:[ \t]*\\(?:r\\)?n|[ \t]*(?:#{1,6} |[-+*>] |\d+[.)] |```|~~~))",
+        answer,
+    ):
         return answer
 
-    return (
-        answer.replace("\\r\\n", "\n")
-        .replace("\\n", "\n")
-        .replace("\\t", "\t")
-    )
+    def replace(match: re.Match[str]) -> str:
+        if match["break"]:
+            return "\n"
+        if match["encoded"]:
+            # Older replies encode entire fences, including Mermaid diagrams.
+            return (
+                match[0].replace("\\r\\n", "\n")
+                .replace("\\n", "\n").replace("\\t", "\t")
+            )
+        return match[0]
+
+    return _REPLY_TOKENS.sub(replace, answer)
 
 
 def generate_reply(messages: list[dict[str, str]]) -> tuple[str, list[str]]:

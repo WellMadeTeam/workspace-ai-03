@@ -166,6 +166,9 @@ def build_system_prompt(documents: list[ContextDocument]) -> str:
     prompt = (
         "You are a helpful assistant in Workspace "
         "for AI Collaboration. Be clear and concise.\n\n"
+        "Write Markdown in the response string with actual line breaks. "
+        "Apply JSON escaping only once; do not double-escape line breaks "
+        "or quotation marks. Preserve literal escapes in code examples.\n\n"
         # The frontend renders only these fenced blocks as diagrams.
         "When a diagram helps, write it in Mermaid inside a fenced code "
         "block that opens with ```mermaid on its own line and closes with "
