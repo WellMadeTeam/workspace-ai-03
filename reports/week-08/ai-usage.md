@@ -6,7 +6,7 @@
 
 ## What we used them for
 
-- Format the supplied #391 transcript and update the meeting report, decisions, and related links.
+- Format the #391 transcript and reconcile the report, decisions, and confirmed Week 9 follow-ups.
 
 - Prepare and update the Week 08 report for #418 from public repository and GitHub evidence, then prepare its commit and pull request and address review corrections to the closeout state, evidence links, and deviations.
   Use sanitized public study records and the public configuration plan/evaluation; no private notes or raw recordings were supplied for this report work.
