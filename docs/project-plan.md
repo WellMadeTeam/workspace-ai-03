@@ -219,6 +219,14 @@ At close, record actual velocity, return unfinished issues to the unscheduled ba
 
 #### REL-09
 
+### SPRINT-10
+
+Provisional goal: The customer can take over the released shared board with checked core journeys, setup instructions, and known limitations.
+
+- **Due:** 2026-12-06
+
+#### REL-10
+
 ## Quality Requirement Testing Plan
 
 Each row is one test, in the order of [the quality requirements index](quality-requirements/README.md); the test itself is defined in its requirement's file.
