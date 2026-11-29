@@ -386,3 +386,16 @@ Weekly reporting and evidence process.
   `cites` maintained documents through [CFG-18](#cfg-18) and the week's supporting artifacts: missing evidence links leave reported completion unverifiable.
   `produces` the public evidence read by [CFG-03](#cfg-03): rewriting an ended week's report changes the historical basis for its release.
 - **What good looks like:** Publish one indexed public weekly report, preserve historical evidence, disclose AI assistance, and separate private Moodle-only material under [Weekly Report Requirements](https://github.com/inno-itpd/itpd/blob/main/requirements/weekly-report-requirements.md).
+
+### CFG-27
+
+User acceptance test record.
+
+- **Status:** Active
+- **Type:** artifact
+- **Purpose:** Keep the customer journeys repeatable across releases and trace each verdict to the deployed build.
+- **Owner:** The members responsible for the customer review and handoff.
+- **Where:** [User acceptance tests](user-acceptance-tests.md).
+- **Connections:** `reads` the meeting evidence from [CFG-26](#cfg-26) to identify who ran each test and what the customer observed.
+  Missing evidence leaves the recorded verdict unverifiable.
+- **What good looks like:** Record the runner, build, outcome and decision for each run under the [user acceptance test requirements](https://github.com/inno-itpd/itpd/blob/main/requirements/user-acceptance-tests-requirements.md).
