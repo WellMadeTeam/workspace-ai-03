@@ -16,8 +16,10 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.backend.src.database import get_db
-from app.backend.src.schemas.message import MessageCreate, MessageCreateResponse, MessageListResponse
-from app.backend.src.services.ai_service import generate_reply
+from app.backend.src.schemas.message import (
+    MessageCreate, MessageCreateResponse, MessageListResponse, MessageResponse,
+)
+from app.backend.src.services.ai_service import generate_reply, unescape_line_breaks
 from app.backend.src.models import Message, Widget
 from app.backend.src.services.context import build_system_prompt, get_context_for_ai
 from app.backend.src.services.analytics import AnalyticsSource, queue_event
@@ -215,7 +217,14 @@ def get_messages(
 
     messages = db.scalars(statement).all()
 
-    return {"items": messages}
+    # Older saved replies may predate escaping cleanup. Normalize the response
+    # objects only, leaving the stored messages and member queries untouched.
+    items = [MessageResponse.model_validate(message) for message in messages]
+    for item in items:
+        if item.role == "ai":
+            item.content = unescape_line_breaks(item.content)
+
+    return MessageListResponse(items=items)
 
 @message_router.delete("/{message_id}", status_code=status.HTTP_204_NO_CONTENT)
 def delete_message(message_id: UUID, db: Session = Depends(get_db)):

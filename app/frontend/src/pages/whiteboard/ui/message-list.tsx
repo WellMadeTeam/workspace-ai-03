@@ -6,8 +6,7 @@ import { MessageContent } from "./message-content";
 import { MarkdownContent } from "./markdown-content";
 import { MessageReferences } from "./message-references";
 
-const bubbleClassName =
-    "whitespace-pre-wrap break-words rounded-xl px-3 py-2 text-sm";
+const bubbleClassName = "break-words rounded-xl px-3 py-2 text-sm";
 
 type MessageListProps = {
     messages: Message[];

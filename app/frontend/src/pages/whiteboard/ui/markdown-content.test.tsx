@@ -38,6 +38,37 @@ describe("MarkdownContent", () => {
         );
     });
 
+    it("renders the saved Table block as a table with headers and rows", async () => {
+        await show(
+            "| Day | Activity |\n| --- | -------- |\n| Mon | Study |\n| Tue | Work |",
+        );
+
+        expect(
+            Array.from(
+                container.querySelectorAll("thead th"),
+                (cell) => cell.textContent,
+            ),
+        ).toEqual(["Day", "Activity"]);
+        expect(container.querySelectorAll("tbody tr")).toHaveLength(2);
+        expect(
+            Array.from(
+                container.querySelectorAll("tbody td"),
+                (cell) => cell.textContent,
+            ),
+        ).toEqual(["Mon", "Study", "Tue", "Work"]);
+    });
+
+    it("preserves alignment and inline formatting in table cells", async () => {
+        await show("| Name | Value |\n| :--- | ---: |\n| **bold** | `code` |");
+
+        expect(container.querySelector("th")?.style.textAlign).toBe("left");
+        expect(container.querySelectorAll("th")[1]?.style.textAlign).toBe(
+            "right",
+        );
+        expect(container.querySelector("td strong")?.textContent).toBe("bold");
+        expect(container.querySelector("td code")?.textContent).toBe("code");
+    });
+
     it("keeps plain and incomplete Markdown readable", async () => {
         await show("plain text\n\n**unfinished");
 
