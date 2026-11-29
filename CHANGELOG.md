@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+### Fixed
+
+- Make the text panel's preview and editing modes clearer and let Delete open the same block deletion confirmation as Backspace.
+
 ## [0.5.1](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.1) - 2026-11-22
 
 No notable product changes.
