@@ -34,7 +34,7 @@ from websockets.asyncio.client import ClientConnection, connect
 # MESSAGES_POLL_S is MESSAGES_POLL_INTERVAL_MS in .../model/use-widget-messages.ts, and
 # TEXT_SAVE_DELAY_S is SAVE_CONTENT_DELAY_MS in .../ui/text-widget-node.tsx.
 WIDGETS_POLL_S = 1.0
-MESSAGES_POLL_S = 2.0
+MESSAGES_POLL_S = 1.0
 TEXT_SAVE_DELAY_S = 0.5
 
 # A change no member has read after this long counts as missed.
