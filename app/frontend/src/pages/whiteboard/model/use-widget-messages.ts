@@ -7,14 +7,14 @@ import {
     type Message,
 } from "../api/message";
 
-const MESSAGES_POLL_INTERVAL_MS = 2000;
+const MESSAGES_POLL_INTERVAL_MS = 1000;
 
 // A sent message shown until the server returns it. `baseCount` is the number
 // of messages loaded when it was sent, so it hides once the list grows.
 type PendingMessage = Message & { baseCount: number };
 
 /**
- * Loads the messages of an AI widget, polling every 2 seconds, and sends
+ * Loads the messages of an AI widget, polling every second, and sends
  * new messages to the server.
  */
 export function useWidgetMessages(widgetId: string) {
