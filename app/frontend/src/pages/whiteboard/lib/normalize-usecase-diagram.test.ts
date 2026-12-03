@@ -1,5 +1,5 @@
 import mermaid from "mermaid";
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 import { normalizeUsecaseDiagram } from "./normalize-usecase-diagram";
 
 const reportedDiagram = `usecaseDiagram
@@ -9,7 +9,80 @@ const reportedDiagram = `usecaseDiagram
   System --> (Order)
   System --> (Search)`;
 
+async function usecaseData(code: string) {
+    const diagram = await mermaid.mermaidAPI.getDiagramFromText(
+        normalizeUsecaseDiagram(code),
+    );
+    // Mermaid's common DiagramDB type omits diagram-specific accessors.
+    const db = diagram.db as {
+        getData: () => { nodes: unknown[]; edges: unknown[] };
+    };
+    return db.getData();
+}
+
 describe("legacy use case diagrams", () => {
+    beforeAll(() => mermaid.initialize({ startOnLoad: false }));
+
+    it.each([
+        ["parenthesized declarations", "(Login)", "(Register)", false],
+        ["parenthesized declarations and links", "(Login)", "(Register)", true],
+        [
+            "angle-bracket declarations and links",
+            "<<Login>>",
+            "<<Register>>",
+            true,
+        ],
+    ])(
+        "renders %s with the original aliases and labels",
+        async (_, login, register, linked) => {
+            const code = `usecaseDiagram
+  actor User
+  usecase ${login} as UC1
+  usecase ${register} as UC2${linked ? "\n  User --> UC1\n  User --> UC2" : ""}`;
+            const { nodes, edges } = await usecaseData(code);
+
+            expect(nodes).toEqual(
+                expect.arrayContaining([
+                    expect.objectContaining({
+                        id: "User",
+                        shape: "usecaseActor",
+                    }),
+                    expect.objectContaining({
+                        id: "UC1",
+                        label: "Login",
+                        shape: "usecaseEllipse",
+                    }),
+                    expect.objectContaining({
+                        id: "UC2",
+                        label: "Register",
+                        shape: "usecaseEllipse",
+                    }),
+                ]),
+            );
+            expect(nodes).toHaveLength(3);
+            expect(edges).toHaveLength(linked ? 2 : 0);
+            if (linked) {
+                expect(edges).toEqual(
+                    expect.arrayContaining([
+                        expect.objectContaining({ start: "User", end: "UC1" }),
+                        expect.objectContaining({ start: "User", end: "UC2" }),
+                    ]),
+                );
+            }
+        },
+    );
+
+    it("repairs aliases under a native header and keeps quoted labels", async () => {
+        const { nodes } = await usecaseData(`usecase-beta
+actor User
+usecase ("Sign in") as UC1
+User --> UC1`);
+
+        expect(nodes).toContainEqual(
+            expect.objectContaining({ id: "UC1", label: "Sign in" }),
+        );
+    });
+
     it("makes the reported reply parse as a native use case diagram", async () => {
         await expect(
             mermaid.parse(normalizeUsecaseDiagram(reportedDiagram)),

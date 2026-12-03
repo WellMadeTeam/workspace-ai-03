@@ -2,12 +2,24 @@
 // parenthesized use cases. Mermaid supports usecase-beta with named nodes.
 // Adapt only the render input; the reply and its copyable source stay intact.
 export function normalizeUsecaseDiagram(code: string): string {
-    if (!/^\s*usecaseDiagram\b/.test(code)) return code;
+    if (!/^\s*(?:usecaseDiagram|usecase-beta)\b/.test(code)) return code;
 
     const nodes = new Map<string, string>();
     let nextId = 0;
 
-    return code.replace(/^\s*usecaseDiagram\b/, "usecase-beta").replace(
+    const nativeCode = code
+        .replace(/^\s*usecaseDiagram\b/, "usecase-beta")
+        .replace(
+            // Preserve the alias used by relationships in these AI-generated
+            // declarations: usecase (Login) as UC1 / usecase <<Login>> as UC1.
+            /^[ \t]*usecase[ \t]+(?:\(([^()\r\n]+)\)|<<([^<>\r\n]+)>>)[ \t]+as[ \t]+([A-Za-z0-9_]+)[ \t]*\r?$/gm,
+            (_, label: string | undefined, stereotype: string, id: string) => {
+                const text = (label ?? stereotype).trim();
+                return `${id}(${text.startsWith('"') ? text : JSON.stringify(text)})`;
+            },
+        );
+
+    return nativeCode.replace(
         // Skip quoted strings and comments so their contents cannot become
         // nodes. Only a statement's first node or an arrow endpoint may be
         // anonymous; named nodes such as Order("Place order") stay intact.
