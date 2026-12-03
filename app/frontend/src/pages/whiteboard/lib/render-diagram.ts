@@ -1,3 +1,5 @@
+import { normalizeUsecaseDiagram } from "./normalize-usecase-diagram";
+
 type Mermaid = typeof import("mermaid").default;
 
 export type DiagramResult = { svg: string } | { error: string };
@@ -47,7 +49,7 @@ export async function renderDiagram(
                     : "default"),
         });
 
-        const { svg } = await mermaid.render(id, code);
+        const { svg } = await mermaid.render(id, normalizeUsecaseDiagram(code));
 
         return { svg };
     } catch (error) {
