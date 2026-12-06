@@ -10,9 +10,9 @@ The supplied planned slot is **3 December 2026, 09:00–10:00 (UTC+3), online wi
 This document is preparation; the supplied slot does not establish that the meeting occurred or that this script was available before it.
 If rescheduled, confirm the actual slot before the [6 December deadline](../../docs/project-plan.md#sprint-10), leaving several hours for reporting and submission; a deadline-day meeting requires a compressed-schedule declaration.
 
-Before opening, the release owner must publish and deploy REL-10 under [#473](https://github.com/WellMadeTeam/workspace-ai-03/issues/473) and verify its tag and commit against production on the university VM.
-At preparation, the candidate tag is `v0.5.3`, commit [`bef9b88378345999fd74caf318f3b7bd8d34766c`](https://github.com/WellMadeTeam/workspace-ai-03/commit/bef9b88378345999fd74caf318f3b7bd8d34766c), and the GitHub release is still a draft; publication and deployment are not established here.
-Prepare root `handoff.md` under [#474](https://github.com/WellMadeTeam/workspace-ai-03/issues/474), two browser profiles, synthetic boards, and the US-19 examples before the walkthrough.
+REL-10 is [v0.5.3, published on 6 December 2026](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3), at protected final product commit [`bef9b88378345999fd74caf318f3b7bd8d34766c`](https://github.com/WellMadeTeam/workspace-ai-03/commit/bef9b88378345999fd74caf318f3b7bd8d34766c).
+The [deployment record](deployment.md) records @danmaninc's member-confirmed manual check on 6 December; no command transcript or individual API and core-task results were supplied.
+Before opening, verify that production still matches this tag and commit, and prepare the [handoff package](../../handoff.md), two browser profiles, synthetic boards, and the US-19 examples.
 Production and dashboard access comes from the university network and the private Week 10 Moodle wrapper's `For customer` section; keep private values and recording links out of public notes and shared screens.
 
 ## Agenda
@@ -21,6 +21,7 @@ Production and dashboard access comes from the university network and the privat
    Show: nothing before permissions; then the [Sprint 10 goal and backlog](../../docs/project-plan.md#sprint-10), published REL-10, and the production board.
    Ask questions 1–3 before recording.
    Record the verified deployed tag/commit and compare completed work with the sprint goal, identifying unfinished work and changed scope.
+   Present REL-10's legacy use case diagram rendering and one-second polling of open AI conversations; the [release notes](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3) retain the missing 30-minute latency recheck as a limitation.
 2. **Resolve Markdown story US-19 — 10 minutes.**
    Show: [US-19](https://github.com/WellMadeTeam/workspace-ai-03/issues/324), [FR-024](../../docs/functional-requirements/fr/FR-024.md), and the production board in two profiles.
    Revisit the escaped-Markdown example from [DEC-055](../../docs/decisions.md#dec-055) and the [implemented fix](https://github.com/WellMadeTeam/workspace-ai-03/pull/447), then demonstrate each story criterion separately:
@@ -47,7 +48,8 @@ Production and dashboard access comes from the university network and the privat
    Ask question 5 for each test and capture a separate customer decision for each result.
 4. **Complete the carried usability-results review — 5 minutes.**
    Show: [UT-01 results](../../docs/usability-tests/ut-01/results.md), its limitations, and the linked findings and triage.
-   Present one assisted team run with three participants, 0/1 unaided completion, and SUS mean 67.5; explain the recruitment shortfall, missing measures, and absent control group.
+   Present one team run with three participants, Tasks 1 and 2 Unaided, Task 3 Assisted, 1/1 unaided main-task completion, and SUS mean 67.5; explain the recruitment shortfall, missing measures, and absent control group.
+   Identify the 6 December member clarification and retrospective confirmation of the main-task end state within 30 minutes; this corrects the original assessment without claiming a new execution or exact duration.
    Recommend retaining diagram discovery as the first improvement and deferring the seven Minor findings; show any later implementation or recheck only with evidence.
    Ask question 6; record the customer disposition without reconstructing missing measurements.
 5. **Resolve earlier customer actions and questions — 5 minutes.**
@@ -59,12 +61,13 @@ Production and dashboard access comes from the university network and the privat
    Ask question 7; carry unresolved matters with an owner and due date rather than implying agreement.
 6. **Quality evidence and any still-open threshold goals — 4 minutes.**
    Show: the [quality testing plan](../../docs/project-plan.md#quality-requirement-testing-plan), [Week 9 evidence](../week-09/README.md#quality-plan-results), production [analytics](../../docs/analytics.md#the-dashboards) and [observability](../../docs/observability.md) dashboards, and [threshold statuses](../../docs/threshold-of-success.md).
-   Identify each QRT's actual build, level, and last run; retain QR-01 and QR-06 failures and the documented limits of the QR-05 excerpt.
+   Identify each QRT's actual build, level, and last run; retain the QR-01 failure and the documented limits of the QR-05 excerpt.
+   Present [QR-06's corrected Passes assessment](../../docs/usability-tests/ut-01/results.md#quality-requirement-and-product-response) as a Sprint 10 review of the original UT-01 evidence, not a new test execution.
    Present any evidenced Sprint 10 rechecks separately, naming SLI-01 for runtime observability evidence; dashboard activity alone is not a new test pass.
    Review only threshold goals still `Open` at meeting time: currently none, because TOS-01–TOS-03 are all `Missed`.
    Ask question 8 about remaining quality limitations and any genuinely open goal; preserve settled historical outcomes.
 7. **Walk through the handoff package and obtain its verdict — 12 minutes.**
-   Show: root `handoff.md` prepared under [#474](https://github.com/WellMadeTeam/workspace-ai-03/issues/474), using `Item`, `Status`, and `Where it lives`, and [Week 9 preparation](../week-09/README.md#handoff-preparation).
+   Show: the [handoff package](../../handoff.md) prepared under [#474](https://github.com/WellMadeTeam/workspace-ai-03/issues/474), using `Item`, `Status`, and `Where it lives`, and [Week 9 preparation](../week-09/README.md#handoff-preparation).
    Walk through all required rows: MVP/REL-10 and protected tag; repository; [deployment instructions](../../docs/deployment.md); the three UAT results and reasons for each failure or unperformed check; deployed-data export/access, retention and deletion; [user README](../../README.md), [setup](../../docs/setup.md), and [features](../../docs/features.md); dashboards/access; credentials; limitations and available workarounds; one [repository Issues-page link](https://github.com/WellMadeTeam/workspace-ai-03/issues); private usability-data deletion status; and [sanitized usability results](../../docs/usability-tests/ut-01/results.md).
    Refer private access values and deletion confirmations to the Moodle wrapper's `For customer` section.
    Identify missing items honestly, agree data handling and VM shutdown at final submission with any exam-demo dependency, and avoid promising an unimplemented export feature.
