@@ -9,6 +9,8 @@ Codex with GitHub CLI, shell commands, and Orca CLI.
 We asked Codex to read Assignment 10, create six SPRINT-10 tasks, and draft Part 1 documentation in [PR #479](https://github.com/WellMadeTeam/workspace-ai-03/pull/479).
 Codex also prepared the Part 4 handoff package and final report for #475, recorded the cancelled customer meeting and presentation preparation, and corrected the public UT-01 assistance classifications and QR-06 assessment from the member's clarification.
 For #476, Codex drafted the reflection from all six retrospectives and the member's two lessons, then linked the final report.
+For #481, Codex drafted the Sprint 10 review and handoff script, checked Markdown and local links, and prepared the PR.
+At the member's request, Codex committed #476 and opened [draft PR #487](https://github.com/WellMadeTeam/workspace-ai-03/pull/487) with the required template, checklist, and final-report dependency.
 
 ## What we did with the output
 
