@@ -9,7 +9,7 @@ Teams of software developers and architects need a shared board to preserve and 
 The team designed `UT-01` and planned recruitment for representative adults who study or work in software development or architecture, have brainstormed in a team, and have used a conversational LLM in the past six months.
 The [test record](../../docs/usability-tests/ut-01/README.md) now proposes six participants in two teams of three, one using the shared board and one using its usual tools; this allocation still awaits review before counted sessions.
 The [surveys](../../docs/usability-tests/ut-01/surveys.md), [consent template](../../docs/usability-tests/ut-01/consent.md), [session instructions](../../docs/usability-tests/ut-01/sessions/README.md), analysis plan, and [QR-06 QRT-01](../../docs/quality-requirements/qr/QR-06.md#qrt-01) prepare the execution week.
-Raw notes, consent records, identity mapping, working analysis, and filtered telemetry belong in the [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data); session capture belongs in the team-owned cloud recordings folder whose link and access instructions belong in Moodle.
+Closeout deletion note: the member confirms that the private usability-data repository/history, recordings, and all team-controlled copies were deleted; retain the [sanitized usability results](../../docs/usability-tests/ut-01/results.md).
 The team will arrange [in-person staging sessions in SPRINT-08](../../docs/usability-tests/ut-01/README.md#schedule), with results due on 21 November.
 No counted session or usability result is claimed.
 

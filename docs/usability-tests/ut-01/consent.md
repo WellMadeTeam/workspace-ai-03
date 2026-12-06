@@ -24,7 +24,7 @@ Your name, contact details, captured data, and other identifying information wil
 The team uses the staging product in a browser, human observers, telemetry collection tools, its private data repository, and team-owned cloud storage.
 Before you sign, the facilitator will explain what will be captured, name the tools involved, and explain how copies they hold are deleted.
 The team will not send your identity data to external generative AI. The team may share only the sanitized session note with external AI tools to analyze feedback about the product.
-Copies held by the team or its tools, including the private repository and its history and the captured data, will be deleted after the course is graded.
+Copies held by the team or its tools, including the private repository and its history and the captured data, will be deleted by the Submission 10 deadline, 6 December 2026.
 The sanitized public record will remain.
 
 ## Your Choices
@@ -44,7 +44,7 @@ By signing, I confirm that:
 - I am 18 years of age or older.
 - I voluntarily agree to participate and to the session capture described to me before signing.
 - I consent to the publication of sanitized notes and aggregate results that do not identify me.
-- I understand that the team and course instructors can access the private materials, and that the private materials and tool-held copies will be deleted after the course is graded.
+- I understand that the team and course instructors can access the private materials, and that the private materials and tool-held copies will be deleted by the Submission 10 deadline, 6 December 2026.
 - I understand that I can stop the session or withdraw, and that my raw notes and captured data will then be removed and my participant code retired.
 
 ### Optional anonymized quotation

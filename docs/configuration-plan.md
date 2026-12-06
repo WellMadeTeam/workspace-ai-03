@@ -85,6 +85,7 @@ Link check.
 - **Owner:** The member maintaining documentation checks.
 - **Where:** [lychee.yml](https://github.com/WellMadeTeam/workspace-ai-03/blob/main/.github/workflows/lychee.yml), with [.lycheeignore](https://github.com/WellMadeTeam/workspace-ai-03/blob/main/.lycheeignore).
 - **Connections:** `reads` `.lycheeignore`: an overbroad exclusion can hide a broken evidence link, while an undocumented access restriction produces unexplained failures.
+  The retired private usability-data link exclusion is removed at closeout; deletion notes now link the sanitized results.
   `enforces` [CFG-18](#cfg-18) and [CFG-26](#cfg-26): the Markdown glob covers maintained documents and weekly evidence; narrowing it leaves one set's links unchecked.
 - **What good looks like:** Check Markdown links on pull requests and pushes to `main`, retaining a reason and manual-check date for excluded links under [Link Checking](https://github.com/inno-itpd/itpd/blob/main/requirements/repository-requirements.md#link-checking).
 
@@ -155,6 +156,7 @@ Deployment runbook and environment separation.
 - **Purpose:** Redeploy, verify, and roll back staging and production independently; without separate directories, project names, and volumes, one deployment can replace the other's containers or data.
 - **Owner:** The member deploying to the university VM.
 - **Where:** [docs/deployment.md](deployment.md); university VM deployments and their Compose projects, named in the runbook.
+  The member confirms VM shutdown on 6 December 2026; the runbook remains available for redeployment.
 - **Connections:** `cites` [CFG-09](#cfg-09): the runbook delegates local build and startup to the setup guide; a stale link leaves a new deployer without prerequisites.
   `reads` [CFG-11](#cfg-11): environment-specific keys, proxy users, project names, and ports separate the deployments; swapping them sends staging traffic or telemetry to production resources.
   `reads` [CFG-03](#cfg-03): the deployed commit must match the tested release; selecting another commit invalidates the staging evidence.
@@ -371,7 +373,8 @@ Usability test records and data-handling protocol.
 - **Connections:** `cites` the UT-01 record, instruments, session instructions, and results: a missing or stale link makes the run or analysis use a different protocol from the planned one.
   `reads` [CFG-23](#cfg-23): session analytics use its event definitions and source property; incompatible filters mix smoke traffic with session events.
   `produces` sanitized results read by [CFG-22](#cfg-22): reporting an unrun session as evidence gives the usability verdict an unsupported basis.
-  `reads` the private usability-data repository and team-owned recordings folder named by role in the protocol: missing granted access prevents team or instructor inspection of the raw evidence.
+  `cites` the [sanitized usability results](usability-tests/ut-01/results.md) after closeout: the member confirms deletion of the private repository/history, recordings, and all team-controlled copies.
+  Instructors’ deletion remains unconfirmed; the team’s dated deletion confirmation belongs in the private Submission 10 wrapper.
 - **What good looks like:** Maintain the test record, consent, instruments, private data separation, sanitized results, and traceable findings under [Usability Testing Requirements](https://github.com/inno-itpd/itpd/blob/main/requirements/usability-testing-requirements.md).
 
 ### CFG-26

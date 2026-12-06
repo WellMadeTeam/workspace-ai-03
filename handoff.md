@@ -10,13 +10,13 @@ No customer acceptance, rejection, handoff session, or customer-observed UAT res
 | Repository | Public during grading; final closeout pending | [Product repository](https://github.com/WellMadeTeam/workspace-ai-03). |
 | Deployment instructions | Available | [docs/deployment.md](docs/deployment.md). |
 | Handoff UAT results | UAT-01, UAT-02, and UAT-03 Not run: meeting cancelled | [UAT index](docs/user-acceptance-tests.md#the-tests) and [missing-handoff declaration](reports/week-10/README.md#deviations); no tested build or result decisions. |
-| Deployed data | Customer transfer and retention not agreed; no export or deletion completion claimed | SQLite deployment and backup procedure in [docs/deployment.md](docs/deployment.md); record actual retention, deletion, and VM shutdown in the Week 10 Moodle wrapper, For customer. |
+| Deployed data | Customer transfer and retention not agreed; no export or deletion completion claimed | SQLite deployment and backup procedure in [docs/deployment.md](docs/deployment.md); record actual retention and deletion in the Week 10 Moodle wrapper, For customer; VM shutdown is confirmed for 6 December 2026 and does not establish deployed-data deletion. |
 | Product documentation | Available | [README.md](README.md), [docs/setup.md](docs/setup.md), [features](docs/features.md), and the [documentation index](docs/index.md). |
-| Dashboards and access | Private values belong in submission; live access and shutdown status not verified here | Week 10 Moodle wrapper, For customer; public [analytics](docs/analytics.md) and [observability](docs/observability.md) describe the signals. |
+| Dashboards and access | VM shut down on 6 December 2026, confirmed by the member; live dashboards are unavailable | Week 10 Moodle wrapper, For customer; public [analytics](docs/analytics.md) and [observability](docs/observability.md) describe the signals. |
 | Credentials | Private; delivery not verified here | Week 10 Moodle wrapper, For customer. |
 | Limitations | Known quality failure and unverified customer journeys remain | See [limitations](#limitations). |
 | Open issues | Unfinished work remains open | [Repository Issues page](https://github.com/WellMadeTeam/workspace-ai-03/issues). |
-| Private usability-data deletion | Deleted before Submission 10 deadline | Dated confirmation belongs in the Week 10 Moodle wrapper, For customer, after the team verifies deletion. |
+| Private usability-data deletion | Member confirms deletion of the private repository/history, recordings, local clones/downloads, and survey, recording, and telemetry copies; instructors’ deletion is assumed but unconfirmed | Record the team’s deletion date in the Week 10 Moodle wrapper, For customer; retain the [sanitized results](docs/usability-tests/ut-01/results.md). |
 | Usability results | Sanitized results available; assistance classification corrected | [UT-01 results](docs/usability-tests/ut-01/results.md), based on one shared-board team of three participants. |
 
 ## Limitations
@@ -32,5 +32,6 @@ The study has one team, no control condition, and missing measurements, so it do
 
 REL-10 deployment was checked manually by danmaninc on 6 December 2026; no command transcript or individual API and core-task results were supplied.
 This deployment confirmation is separate from the missing customer UAT review.
-The university VM is reachable only from the university network and is due for shutdown under final submission closeout.
-The repository and release artifacts remain the route to the product after shutdown; deployment access, retention, and shutdown completion require the private wrapper's actual record.
+The member confirms that the university VM was shut down on 6 December 2026; the staging and production deployments and their dashboards are unavailable.
+The repository, release artifacts, and setup instructions remain the route to the product.
+Record the shutdown date and private access details in the Week 10 Moodle wrapper; deployed-data transfer and retention remain unagreed.

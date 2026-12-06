@@ -323,7 +323,8 @@ The supplied request-log extract covers only the final portion of the reported c
 It includes successful backend requests, but HTTP success is not usability-task success.
 Request identifiers do not provide a shared query identifier or a board/participant link to the analytics export.
 The log extract therefore cannot establish complete session coverage, task durations, or the outcome of the separate analytics failure.
-Raw telemetry, private identifiers, and exact collection timestamps remain in the [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data) (GitHub sign-in and granted access required).
+Closeout deletion note: the member confirms that the private usability-data repository/history, recordings, and all team-controlled copies were deleted.
+The [sanitized results](#limitations) remain; the raw telemetry, private identifiers, and exact collection timestamps are no longer available from the deleted stores.
 
 ## Limitations
 
