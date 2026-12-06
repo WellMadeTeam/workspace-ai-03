@@ -266,8 +266,7 @@ The result and the last check of each test are in the [Quality Requirement Testi
 - **Checked UATs:** None; the customer meeting was cancelled, as declared in the [missing-handoff record](https://github.com/WellMadeTeam/workspace-ai-03/blob/36c803d1249ea8203c9c80438953e16f5f4aa6b9/reports/week-10/README.md#deviations).
 
 The final product commit is `bef9b88378345999fd74caf318f3b7bd8d34766c`.
-No build was tested at a Sprint 10 handoff.
-The [deployment record](../reports/week-10/deployment.md) records the unavailable VM connection in this session; the deployed tag and core task remain unverified.
+The deployment was [checked manually by danmaninc](../reports/week-10/deployment.md).
 Product code is frozen at the protected tag, and SPRINT-10 remains open until final closeout.
 
 ## Quality Requirement Testing Plan
@@ -284,10 +283,8 @@ Each row is one test, in the order of [the quality requirements index](quality-r
 
 QR-01 remains Fails after the supplied SPRINT-08 closeout run exceeded the two-second limit for 12 query-message reads.
 Its evidence records member-confirmed provenance and the run after the planned sprint deadline; no fix or recheck is planned for SPRINT-09.
-QR-06 Passes after the member's 2026-12-06 reassessment of the original SPRINT-08 UT-01 evidence, recorded in [PR #485](https://github.com/WellMadeTeam/workspace-ai-03/pull/485).
-Tasks 1 and 2 were Unaided, and the member confirmed Task 1 reached its end state within 30 minutes: U=1, N=1, three counted participants, and no missing main-task outcomes.
-Task 3 remains Assisted and is outside the main-task criterion; exact task durations remain unrecorded.
-This Sprint 10 evidence review is not a new test execution; the corrected assessment is linked at its immutable review commit while the maintained usability-record correction awaits merge in #485.
+QR-06 Passes after the member's 2026-12-06 reassessment of the original SPRINT-08 UT-01 evidence in [PR #485](https://github.com/WellMadeTeam/workspace-ai-03/pull/485): Tasks 1 and 2 were Unaided, and Task 1 reached its end state within 30 minutes.
+This Sprint 10 evidence review is not a new execution; Task 3 remains Assisted, and exact task durations remain unrecorded.
 A targeted diagram-discovery recheck does not replace UT-01 or establish its main-task timing.
 Failed checks remain distinct from checks that did not run or lack sufficient evidence, which are Not verified.
 QR-03 has a [member-confirmed scenario check](../reports/week-07/README.md#qr-03-scenario-check-2026-11-15), but its requirement defines no QRT, so it has no test row here.
