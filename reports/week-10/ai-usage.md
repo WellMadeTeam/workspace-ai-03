@@ -31,3 +31,12 @@ For Part 4, repository Markdown lint, local link checking, and whitespace checks
 The member clarified that the team answered participants' functionality questions, but participants did not need assistance to accomplish Tasks 1 and 2 themselves.
 Codex updated the public records to preserve those answered questions alongside the Unaided outcomes and removed stale statements that all three tasks were Assisted.
 At the member's request, Codex committed the Part 4 documentation on `475-record-handoff-results` and opened [draft PR #485](https://github.com/WellMadeTeam/workspace-ai-03/pull/485) using the repository template and course author/reviewer checklist.
+
+## Final closeout documentation
+
+Codex refreshed stale merge claims, replaced retired private-data links with deletion notes and sanitized-results links, removed their link-check exclusion, and reconciled the maintained protocol, configuration inventory, deployment runbook, analytics, observability, and handoff.
+The member supplied confirmation that all team-controlled private usability data was deleted and the university VM was shut down on 6 December 2026.
+Instructors’ deletion is the member’s assumption and remains unconfirmed; no independent deletion or shutdown check is claimed.
+Earlier reports received only the course-required retired-link cleanup; submitted snapshots and original findings remain unchanged.
+Markdown lint, tracked-file local link checking, and whitespace checks passed; MkDocs built with existing warnings about links outside the documentation site.
+The full external link check failed with connection errors; external links still require verification on the final submission commit.

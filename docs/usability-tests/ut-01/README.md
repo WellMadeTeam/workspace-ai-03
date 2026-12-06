@@ -466,19 +466,18 @@ Do not count a session without the required consent or capture, or one that is t
 A participant who cannot complete a task still counts, because that outcome is evidence.
 If a participant withdraws, remove their raw notes and captured data and retire their code.
 
-Keep consent records, the identity mapping, raw notes, working analysis, and the test's filtered telemetry export in the [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data) (GitHub sign-in and granted team/instructor access required).
-Keep session-capture data in the team-owned cloud folder shared with instructors.
-The private repository, its history, captured data, and copies held by tools are deleted after the course is graded; the sanitized public record remains.
+Closeout deletion note: the member confirms deletion of the private usability-data repository and history, recordings folder, local clones and downloads, and copies in survey, recording, and telemetry tools.
+The [sanitized results](results.md) remain available for grading.
+Instructors’ deletion is assumed by the member but unconfirmed; the team’s dated deletion confirmation belongs in the private Submission 10 wrapper.
 Publish only sanitized session notes and aggregate results; keep identities, access instructions, and private folder links out of this repository.
 
 ## Evidence Map
 
 - The public repository contains this sanitized test design and the [sanitized session notes](sessions/README.md#recorded-sessions) and the [results](results.md).
-- The [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data) holds consent records, identity mapping, raw notes, working analysis, and the filtered telemetry export; GitHub sign-in and granted team/instructor access are required.
-- The team-owned cloud folder holds session-capture data and is shared with instructors; its link and access instructions stay in the private repository and Moodle submission.
+- The private usability-data repository/history and recordings folder were deleted, as confirmed by the member; the [sanitized results](results.md) replace their retired links.
 - The public consent template is [`consent.md`](consent.md); completed consent records remain private.
 - The Week 7 report links the public profile and session plan and claims no usability result.
-- The Moodle submission carries the private repository and recordings-folder access instructions and the private text-archive fallback if instructors cannot access GitHub.
+- The Submission 10 Moodle wrapper carries the team’s dated deletion confirmation instead of retired private repository, recordings-folder, or archive links.
 - Never send participant identities, consent records, or raw notes to an external generative AI service.
 
 ## Results

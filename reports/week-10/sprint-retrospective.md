@@ -7,7 +7,8 @@ The presentation does not establish a completed Sprint Review, customer UAT re-r
 The [Sprint 10 plan](../../docs/project-plan.md#sprint-10) records planned and actual velocity of 0 story points: no user stories were selected, and the completed bug fixes are tasks.
 REL-10 is published as [v0.5.3](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3), with its manual deployment check recorded in the [deployment evidence](deployment.md).
 There is no later sprint; unfinished work belongs in the unscheduled product backlog at final closeout.
-Final repository cleanup, VM shutdown, and private submission remain separate work under #477; this retrospective does not establish their completion.
+At retrospective preparation, final repository cleanup, VM shutdown, and private submission remained separate work under #477.
+At closeout, the member confirmed VM shutdown on 6 December 2026 and team-controlled private usability-data deletion; the [final report](README.md#deviations) records those confirmations and the remaining work.
 
 ## What Went Well
 

@@ -1,5 +1,8 @@
 # Analytics
 
+The university VM was shut down on 6 December 2026, as confirmed by the member; its live analytics backend and dashboards are unavailable.
+The [deployment runbook](deployment.md#closeout-status) records the closeout status.
+
 ## The Value And The Metrics
 
 The focus metric is [weekly boards completing a context-reuse flow](#weekly-boards-completing-a-context-reuse-flow).

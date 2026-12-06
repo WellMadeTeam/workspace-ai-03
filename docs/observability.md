@@ -2,6 +2,9 @@
 
 This page explains what the backend records about requests and where the team can check it.
 
+The university VM was shut down on 6 December 2026, as confirmed by the member; its live observability backend and dashboards are unavailable.
+The [deployment runbook](deployment.md#closeout-status) records the closeout status.
+
 ## The Signals
 
 The backend will send a request-duration metric to OpenObserve.

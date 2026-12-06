@@ -17,7 +17,7 @@ The [sanitized sessions](../../docs/usability-tests/ut-01/sessions/README.md) su
 [QR-06 QRT-01](../../docs/quality-requirements/qr/QR-06.md#qrt-01) fails the fixed 100% unaided bar.
 The conclusion cannot establish reduced tool switching; the [triage](../../docs/usability-tests/ut-01/results.md#triage) selects the Major diagram-discovery finding for [#405](https://github.com/WellMadeTeam/workspace-ai-03/issues/405) and defers seven Minor recommendations for review.
 The fix has no landed implementation or successful unaided recheck and has moved to SPRINT-09.
-Raw study records and telemetry remain in the [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data), which requires sign-in and granted access and is therefore excluded from the link check.
+Closeout deletion note: the member confirms that the private usability-data repository/history, recordings, and all team-controlled copies were deleted; retain the [sanitized usability results](../../docs/usability-tests/ut-01/results.md).
 
 The [configuration plan](../../docs/configuration-plan.md) inventories 26 Active items across five groups.
 The [evaluation](cm-evaluation.md) judges seven local goals and proposes simplifying the repeated AGENTS check explanations into a named check index, keeping the required sections, edit boundaries, course router, setup guide, and workflow definitions.
@@ -94,7 +94,7 @@ Use the [UT-01 results and conclusion](../../docs/usability-tests/ut-01/results.
 Use the [configuration plan](../../docs/configuration-plan.md), the [evaluation's seven goal sections](cm-evaluation.md), their tradeoffs, and its [first change](cm-evaluation.md#the-first-change) as the configuration evidence.
 Do not interpret proposed changes as implemented work.
 
-The [private usability-data repository](https://github.com/WellMadeTeam/workspace-ai-03-usability-data) holds consent, mapping, raw notes, and telemetry; it requires granted access.
+Closeout deletion note: the member confirms that the private usability-data repository/history, recordings, and all team-controlled copies were deleted; retain the [sanitized usability results](../../docs/usability-tests/ut-01/results.md).
 The team-owned cloud recordings folder remains the separate capture destination named by the study; its private link and access instructions belong in Moodle.
 The evaluation records member-confirmed baseline access; continued accessibility through grading is carried into Week 9 submission checks, rather than claimed as a new private-access test here.
 The counted run used telemetry and observer capture without video, so no video recording is claimed.

@@ -7,6 +7,14 @@ The build and the local run are in [the setup page](setup.md), and this page rep
 No real address, host name, password, or key is written here.
 The VM's IPv4 address is in the team's Moodle submission, and every command below reads it from an environment variable.
 
+## Closeout Status
+
+The member confirms that the university VM was shut down on 6 December 2026.
+Staging, production, OpenPanel, and OpenObserve on that VM are unavailable.
+The steps below remain the redeployment runbook; the [setup page](setup.md) supports a local run.
+Shutdown does not establish deletion of deployed product data or backups.
+Record the shutdown date and private handoff details in the Submission 10 Moodle wrapper.
+
 ## Environments
 
 The product runs in four environments.
