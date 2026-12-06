@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## [Unreleased]
 
+## [0.5.3](https://github.com/WellMadeTeam/workspace-ai-03/tree/v0.5.3) - 2026-12-06
+
+### Fixed
+
 - Render AI replies using `usecaseDiagram` and anonymous use cases as use case diagrams while preserving their original source.
 - Poll an open AI conversation every second to reduce the delay before other members see new query messages.
 
