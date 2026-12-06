@@ -237,12 +237,23 @@ The released build is `32b15b5eb21d5308b863a9d360896502873299a2`; the Week 09 re
 
 ### SPRINT-10
 
-Provisional goal: The customer can take over the released shared board with checked core journeys, setup instructions, and known limitations.
+The product is presented in class with bug fixes and improvements identified during the review and presentation preparation, and is ready for handoff to the customer.
 
 - **Due:** 2026-12-06
+- **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/WellMadeTeam/workspace-ai-03/milestone/10)
+- **Planned Velocity:** 0
 
-Consider the unscheduled Sprint 9 issues #433 (presentation deck and timed rehearsal), #391 (full usability-results review and earlier action points), and #405 (diagram discovery and its unaided staging recheck) during SPRINT-10 planning.
-They remain in the product backlog without milestone, Responsible, Accountable, or assignees until selected; their priorities are retained.
+This is a task sprint: no user stories are created or assigned to SPRINT-10, so the hand-computed total of selected story points is 0.
+Prepare the class presentation, address the bug fixes and improvements identified during review and presentation preparation, and prepare the final release and customer handoff.
+The milestone is the source of the selected tasks; unfinished Sprint 9 work remains in the unscheduled product backlog unless selected there.
+
+The combined in-person Sprint Review and customer handoff is scheduled for 3 December 2026 at 09:00, with a 60-minute agenda.
+The schedule leaves time before the 6 December 23:59 submission cutoff for handoff updates, review, checks, and the Moodle upload.
+This is the scheduled arrangement; the meeting report or missing-handoff declaration will record what actually occurred.
+
+Publish and deploy REL-10 before the handoff, prepare the handoff package and meeting script, and re-run the three active UATs with the customer when the meeting takes place.
+If the handoff does not take place, declare the deviation and preserve the available evidence without claiming customer acceptance or a UAT run.
+Complete the final report, reflection, retrospective, and AI usage, then close the sprint and prepare the final repository snapshot and submission.
 
 #### REL-10
 
