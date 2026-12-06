@@ -257,6 +257,18 @@ Complete the final report, reflection, retrospective, and AI usage, then close t
 
 #### REL-10
 
+- **Released:** [v0.5.3](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3) on 2026-12-06.
+- **Checked QRs:**
+  - [QR-06](quality-requirements/qr/QR-06.md): Sprint 10 reassessment of the original UT-01 evidence; no new execution.
+
+The result and the last check of each test are in the [Quality Requirement Testing Plan](#quality-requirement-testing-plan).
+
+- **Checked UATs:** None; the customer meeting was cancelled, as declared in the [missing-handoff record](https://github.com/WellMadeTeam/workspace-ai-03/blob/36c803d1249ea8203c9c80438953e16f5f4aa6b9/reports/week-10/README.md#deviations).
+
+The final product commit is `bef9b88378345999fd74caf318f3b7bd8d34766c`.
+The deployment was [checked manually by danmaninc](../reports/week-10/deployment.md).
+Product code is frozen at the protected tag, and SPRINT-10 remains open until final closeout.
+
 ## Quality Requirement Testing Plan
 
 Each row is one test, in the order of [the quality requirements index](quality-requirements/README.md); the test itself is defined in its requirement's file.
@@ -267,12 +279,13 @@ Each row is one test, in the order of [the quality requirements index](quality-r
 | [QR-02](quality-requirements/qr/QR-02.md) | [QR-02 QRT-01](quality-requirements/qr/QR-02.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
 | [QR-04](quality-requirements/qr/QR-04.md) | [QR-04 QRT-01](quality-requirements/qr/QR-04.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
 | [QR-05](quality-requirements/qr/QR-05.md) | [QR-05 QRT-01](quality-requirements/qr/QR-05.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
-| [QR-06](quality-requirements/qr/QR-06.md) | [QR-06 QRT-01](quality-requirements/qr/QR-06.md#qrt-01) | Fails | [SPRINT-08](#sprint-08) | [SPRINT-08](#sprint-08) | [UT-01 results](usability-tests/ut-01/results.md#team-task-results) |
+| [QR-06](quality-requirements/qr/QR-06.md) | [QR-06 QRT-01](quality-requirements/qr/QR-06.md#qrt-01) | Passes | [SPRINT-10](#sprint-10) | [SPRINT-08](#sprint-08) | [Corrected UT-01 assessment](https://github.com/WellMadeTeam/workspace-ai-03/blob/36c803d1249ea8203c9c80438953e16f5f4aa6b9/docs/usability-tests/ut-01/results.md#team-task-results) |
 
 QR-01 remains Fails after the supplied SPRINT-08 closeout run exceeded the two-second limit for 12 query-message reads.
 Its evidence records member-confirmed provenance and the run after the planned sprint deadline; no fix or recheck is planned for SPRINT-09.
-QR-06 remains Fails on the original SPRINT-08 UT-01 evidence.
-A targeted diagram-discovery recheck cannot establish that all participants completed the original main task unaided, replace UT-01, or change that historical usability verdict.
+QR-06 Passes after the member's 2026-12-06 reassessment of the original SPRINT-08 UT-01 evidence in [PR #485](https://github.com/WellMadeTeam/workspace-ai-03/pull/485): Tasks 1 and 2 were Unaided, and Task 1 reached its end state within 30 minutes.
+This Sprint 10 evidence review is not a new execution; Task 3 remains Assisted, and exact task durations remain unrecorded.
+A targeted diagram-discovery recheck does not replace UT-01 or establish its main-task timing.
 Failed checks remain distinct from checks that did not run or lack sufficient evidence, which are Not verified.
 QR-03 has a [member-confirmed scenario check](../reports/week-07/README.md#qr-03-scenario-check-2026-11-15), but its requirement defines no QRT, so it has no test row here.
 
