@@ -242,6 +242,7 @@ The product is presented in class with bug fixes and improvements identified dur
 - **Due:** 2026-12-06
 - **Sprint Backlog:** [the issues scheduled into SPRINT-10](https://github.com/WellMadeTeam/workspace-ai-03/milestone/10)
 - **Planned Velocity:** 0
+- **Actual Velocity:** 0 = sum of completed user-story points; no user stories were selected, and the completed polling and use-case diagram fixes are tasks.
 
 This is a task sprint: no user stories are created or assigned to SPRINT-10, so the hand-computed total of selected story points is 0.
 Prepare the class presentation, address the bug fixes and improvements identified during review and presentation preparation, and prepare the final release and customer handoff.
@@ -249,11 +250,14 @@ The milestone is the source of the selected tasks; unfinished Sprint 9 work rema
 
 The combined in-person Sprint Review and customer handoff is scheduled for 3 December 2026 at 09:00, with a 60-minute agenda.
 The schedule leaves time before the 6 December 23:59 submission cutoff for handoff updates, review, checks, and the Moodle upload.
-This is the scheduled arrangement; the meeting report or missing-handoff declaration will record what actually occurred.
+The meeting was cancelled, and its allocated time was used for presentation preparation, as recorded in the [missing-handoff declaration](../reports/week-10/README.md#deviations).
 
 Publish and deploy REL-10 before the handoff, prepare the handoff package and meeting script, and re-run the three active UATs with the customer when the meeting takes place.
 If the handoff does not take place, declare the deviation and preserve the available evidence without claiming customer acceptance or a UAT run.
 Complete the final report, reflection, retrospective, and AI usage, then close the sprint and prepare the final repository snapshot and submission.
+
+There is no later sprint.
+Unfinished work remains open in the unscheduled product backlog; final milestone and ownership cleanup is tracked separately.
 
 #### REL-10
 
@@ -263,7 +267,7 @@ Complete the final report, reflection, retrospective, and AI usage, then close t
 
 The result and the last check of each test are in the [Quality Requirement Testing Plan](#quality-requirement-testing-plan).
 
-- **Checked UATs:** None; the customer meeting was cancelled, as declared in the [missing-handoff record](https://github.com/WellMadeTeam/workspace-ai-03/blob/36c803d1249ea8203c9c80438953e16f5f4aa6b9/reports/week-10/README.md#deviations).
+- **Checked UATs:** None; the customer meeting was cancelled, as declared in the [missing-handoff record](../reports/week-10/README.md#deviations).
 
 The final product commit is `bef9b88378345999fd74caf318f3b7bd8d34766c`.
 The deployment was [checked manually by danmaninc](../reports/week-10/deployment.md).
@@ -279,11 +283,12 @@ Each row is one test, in the order of [the quality requirements index](quality-r
 | [QR-02](quality-requirements/qr/QR-02.md) | [QR-02 QRT-01](quality-requirements/qr/QR-02.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
 | [QR-04](quality-requirements/qr/QR-04.md) | [QR-04 QRT-01](quality-requirements/qr/QR-04.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
 | [QR-05](quality-requirements/qr/QR-05.md) | [QR-05 QRT-01](quality-requirements/qr/QR-05.md#qrt-01) | Passes | [SPRINT-09](#sprint-09) | [SPRINT-09](#sprint-09) | [Week 09 results](../reports/week-09/README.md#quality-plan-results) |
-| [QR-06](quality-requirements/qr/QR-06.md) | [QR-06 QRT-01](quality-requirements/qr/QR-06.md#qrt-01) | Passes | [SPRINT-10](#sprint-10) | [SPRINT-08](#sprint-08) | [Corrected UT-01 assessment](https://github.com/WellMadeTeam/workspace-ai-03/blob/36c803d1249ea8203c9c80438953e16f5f4aa6b9/docs/usability-tests/ut-01/results.md#team-task-results) |
+| [QR-06](quality-requirements/qr/QR-06.md) | [QR-06 QRT-01](quality-requirements/qr/QR-06.md#qrt-01) | Passes | [SPRINT-10](#sprint-10) | [SPRINT-08](#sprint-08) | [Corrected UT-01 assessment](usability-tests/ut-01/results.md#team-task-results) |
 
 QR-01 remains Fails after the supplied SPRINT-08 closeout run exceeded the two-second limit for 12 query-message reads.
 Its evidence records member-confirmed provenance and the run after the planned sprint deadline; no fix or recheck is planned for SPRINT-09.
 QR-06 Passes after the member's 2026-12-06 reassessment of the original SPRINT-08 UT-01 evidence in [PR #485](https://github.com/WellMadeTeam/workspace-ai-03/pull/485): Tasks 1 and 2 were Unaided, and Task 1 reached its end state within 30 minutes.
+The team answered participants' functionality questions, but participants did not need assistance to accomplish Tasks 1 and 2 themselves.
 This Sprint 10 evidence review is not a new execution; Task 3 remains Assisted, and exact task durations remain unrecorded.
 A targeted diagram-discovery recheck does not replace UT-01 or establish its main-task timing.
 Failed checks remain distinct from checks that did not run or lack sufficient evidence, which are Not verified.

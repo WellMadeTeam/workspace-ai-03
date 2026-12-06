@@ -33,17 +33,19 @@ This eligibility confirmation does not repair the missing measurements or instru
 
 ### T-01 shared task record
 
-The team member confirmed completion with assistance on all three tasks.
+On 2026-12-06, the member corrected the earlier interpretation: Tasks 1 and 2 were completed unaided; Task 3 required assistance.
+This corrects the classification of the original run; no new run is claimed.
 The task names correspond to [the UT-01 tasks](../README.md#the-tasks).
 The 30-, 10-, and 10-minute task limits in the design are not recorded elapsed times.
 
 | Task | Team outcome | Assistance | Actual elapsed time |
 | --- | --- | --- | --- |
-| Task 1: Brainstorm ideas and select one | Assisted | P-01 needed help with editing-related technical difficulties and bugs and asked questions about functionality; P-02 and P-03 asked questions about functionality and received assistance. | Not recorded |
-| Task 2: Reuse another member's AI answer | Assisted | All three participants asked questions about functionality and received assistance. | Not recorded |
+| Task 1: Brainstorm ideas and select one | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not recorded |
+| Task 2: Reuse another member's AI answer | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not recorded |
 | Task 3: Create and share a diagram | Assisted | All three participants needed a substantial hint to locate the diagram feature. | Not recorded |
 
-These are retrospective outcome confirmations, not reconstructed timings.
+On 2026-12-06, the member also confirmed that Task 1 reached its end state of at least two recorded ideas and one selected within 30 minutes without needing assistance to accomplish the task themselves.
+These are retrospective outcome and time-limit confirmations, not reconstructed exact timings.
 Detailed descriptions of the selected idea, reused answer, and final diagram are not established by the supplied notes or questionnaire.
 The formal QR/QRT verdict is separate from this session record.
 

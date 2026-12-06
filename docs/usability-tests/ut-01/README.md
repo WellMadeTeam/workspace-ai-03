@@ -46,7 +46,7 @@ A session that fails to meet the profile is exploratory and is not counted.
 ### Actual study allocation
 
 Three participants took part as one team using the shared board only.
-Every participant completed all three tasks with assistance, giving three participant observation records from one team run (`T-01`).
+The team completed Tasks 1 and 2 unaided and Task 3 with assistance, giving three participant observation records from one team run (`T-01`), following the member's correction on 2026-12-06.
 All three participant sessions count following the team's eligibility confirmation on 2026-11-22; their shared outcomes represent one team run.
 There were not enough volunteers to form a control group.
 The customer agreed that a control group was desirable but optional, depending on recruitment.

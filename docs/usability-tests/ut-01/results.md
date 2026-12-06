@@ -42,15 +42,18 @@ The full scenarios and planned time limits remain in [UT-01](README.md#the-tasks
 
 | Team run | Task | Outcome | Help given | Elapsed minutes | Sanitized evidence |
 | --- | --- | --- | --- | --- | --- |
-| T-01 | Task 1: Brainstorm ideas and select one | Assisted | Editing-related technical difficulties for P-01; all participants asked questions about functionality and received assistance. | Not recorded | [Shared task record](sessions/README.md#t-01-shared-task-record) |
-| T-01 | Task 2: Reuse another member's AI answer | Assisted | All three participants asked questions about functionality and received assistance. | Not recorded | [Shared task record](sessions/README.md#t-01-shared-task-record) |
+| T-01 | Task 1: Brainstorm ideas and select one | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not recorded | [Shared task record](sessions/README.md#t-01-shared-task-record) |
+| T-01 | Task 2: Reuse another member's AI answer | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not recorded | [Shared task record](sessions/README.md#t-01-shared-task-record) |
 | T-01 | Task 3: Create and share a diagram | Assisted | All three participants needed a substantial hint to locate the feature. | Not recorded | [Shared task record](sessions/README.md#t-01-shared-task-record) |
 
 All tasks were reported as completed, rather than stopped early.
-For the main task, reported completion is 1/1 team runs (100%, assisted), and unaided completion is 0/1 (0%); Tasks 2 and 3 were also completed with assistance.
-For QR-06, U=0 and N=1, with three distinct counted participants and no missing main-task outcome; the observed assisted outcome cannot meet the fixed 100% unaided bar.
+On 2026-12-06, the member corrected the original assistance classification: Tasks 1 and 2 were Unaided; Task 3 remains Assisted.
+For the main task, reported completion and unaided completion are both 1/1 team runs (100%).
+On 2026-12-06, the member also confirmed that Task 1 reached its end state of at least two recorded ideas and one selected within 30 minutes without needing assistance to accomplish the task themselves.
+For QR-06, U=1 and N=1, so U / N = 100%, with three distinct counted participants, no exclusions, and no missing main-task outcomes: Passes.
+The fixed criterion and the original run date are unchanged.
 These are descriptions of one team, not population success rates.
-Detailed end-state descriptions and evidence of completion within the planned time limits are unavailable in the supplied notes and questionnaires.
+The main-task end state and compliance with its 30-minute limit are retrospectively member-confirmed; exact durations and detailed end-state descriptions remain unavailable in the supplied notes and questionnaires.
 On 2026-11-22, the team confirmed a retained board state showing a query that reused selected AI replies as context; the state remains private and was not independently inspected for this update.
 The team did not collect the answer to whether participants needed a messenger.
 Do not substitute the planned limits, questionnaire timestamps, request latencies, or the telemetry collection window for task duration.
@@ -63,14 +66,14 @@ All three participants are counted; copied shared outcomes do not add independen
 
 | Participant | Team run | Task | Shared outcome | Assistance | SEQ (1–7) | Tool switches | Observed minutes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [P-01](sessions/P-01.md#task-results) | T-01 | Task 1 | Assisted | Editing-related technical difficulties and questions about functionality. | Not collected | Not recorded | Not recorded |
-| [P-01](sessions/P-01.md#task-results) | T-01 | Task 2 | Assisted | Questions about functionality; assistance received. | Not collected | Not recorded | Not recorded |
+| [P-01](sessions/P-01.md#task-results) | T-01 | Task 1 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
+| [P-01](sessions/P-01.md#task-results) | T-01 | Task 2 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
 | [P-01](sessions/P-01.md#task-results) | T-01 | Task 3 | Assisted | Substantial hint to locate diagram creation. | Not collected | Not recorded | Not recorded |
-| [P-02](sessions/P-02.md#task-results) | T-01 | Task 1 | Assisted | Questions about functionality; assistance received. | Not collected | Not recorded | Not recorded |
-| [P-02](sessions/P-02.md#task-results) | T-01 | Task 2 | Assisted | Questions about functionality; assistance received. | Not collected | Not recorded | Not recorded |
+| [P-02](sessions/P-02.md#task-results) | T-01 | Task 1 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
+| [P-02](sessions/P-02.md#task-results) | T-01 | Task 2 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
 | [P-02](sessions/P-02.md#task-results) | T-01 | Task 3 | Assisted | Substantial hint to locate diagram creation. | Not collected | Not recorded | Not recorded |
-| [P-03](sessions/P-03.md#task-results) | T-01 | Task 1 | Assisted | Questions about functionality; assistance received. | Not collected | Not recorded | Not recorded |
-| [P-03](sessions/P-03.md#task-results) | T-01 | Task 2 | Assisted | Questions about functionality; assistance received. | Not collected | Not recorded | Not recorded |
+| [P-03](sessions/P-03.md#task-results) | T-01 | Task 1 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
+| [P-03](sessions/P-03.md#task-results) | T-01 | Task 2 | Unaided | The team answered functionality questions; participants did not need assistance to complete the task themselves. | Not collected | Not recorded | Not recorded |
 | [P-03](sessions/P-03.md#task-results) | T-01 | Task 3 | Assisted | Substantial hint to locate diagram creation. | Not collected | Not recorded | Not recorded |
 
 ### Individual SUS scores
@@ -109,7 +112,7 @@ The [triage](#triage) retains these severity assessments and records the selecte
 | Theme | Supporting evidence | Findings and interpretation |
 | --- | --- | --- |
 | Feature discovery requires guidance | [P-01](sessions/P-01.md#task-results), [P-02](sessions/P-02.md#task-results), and [P-03](sessions/P-03.md#task-results) all needed a substantial hint to locate diagram creation; all tasks involved functionality questions. | [Finding 1](#finding-1): Major; substantial help was explicitly reported for diagram discovery. |
-| AI capabilities and context behavior do not match expectations | [P-02](sessions/P-02.md#connections-and-context) was unsure what connections pass to AI and wanted AI to act beyond its block; [P-03](sessions/P-03.md#ai-capabilities-and-output) expected AI to create text blocks. All three needed assistance on Task 2. | [Finding 2](#finding-2): Minor; the records establish uncertainty and assistance but not substantial help attributable specifically to the capability mismatch. |
+| AI capabilities and context behavior do not match expectations | [P-02](sessions/P-02.md#connections-and-context) was unsure what connections pass to AI and wanted AI to act beyond its block; [P-03](sessions/P-03.md#ai-capabilities-and-output) expected AI to create text blocks. Task 2 was completed unaided under the corrected classification. | [Finding 2](#finding-2): Minor; the records establish uncertainty but not substantial help attributable specifically to the capability mismatch. |
 | Reading and editing areas create friction | [P-01](sessions/P-01.md#reading-and-reusing-replies) and [P-02](sessions/P-02.md#block-interaction) had a small reply area; P-01 also had preview/edit confusion and P-02 a small message-edit field. | [Finding 3](#finding-3) and [Finding 4](#finding-4): Minor; the records establish editing and reading friction without verified loss of work or substantial help caused by each issue. |
 
 The positive feedback also has support from multiple participants: [P-02](sessions/P-02.md#sus-and-post-test) valued context from multiple blocks and convenient block/connection creation, while [P-03](sessions/P-03.md#sus-and-post-test) valued everyone working in one place.
@@ -145,14 +148,14 @@ The evidence does not establish a rendering defect or the exact time needed to d
 
 Participants were unsure how connections supply context and expected AI actions beyond an AI block's actual capabilities.
 
-- **Severity:** Minor — uncertainty, assistance, and manual-transfer friction were recorded, but the evidence does not establish substantial help or inability to use a central feature caused specifically by this mismatch.
-- **Tasks:** UT-01 Task 2; UT-01 P-01, UT-01 P-02, and UT-01 P-03 received functionality assistance. Specific capability observations are attributed to P-02 and P-03; P-01's copying difficulty and ambiguous P-02/P-03 copying observations have no recorded task boundary.
-- **Evidence:** [P-02](sessions/P-02.md#connections-and-context) was unsure whether a connection would pass content and wanted AI to act beyond its block; [P-03](sessions/P-03.md#ai-capabilities-and-output) expected AI to create text blocks. [P-01](sessions/P-01.md#reading-and-reusing-replies) found copying inconvenient; the [shared observations](sessions/README.md#shared-observations) retain ambiguous P-02/P-03 attribution without duplicating it. The [team-task results](#team-task-results) record Assisted context reuse.
+- **Severity:** Minor — uncertainty and manual-transfer friction were recorded, but the evidence does not establish substantial help or inability to use a central feature caused specifically by this mismatch.
+- **Tasks:** UT-01 Task 2; UT-01 P-01, UT-01 P-02, and UT-01 P-03 completed it unaided under the member's corrected classification. Specific capability observations are attributed to P-02 and P-03; P-01's copying difficulty and ambiguous P-02/P-03 copying observations have no recorded task boundary.
+- **Evidence:** [P-02](sessions/P-02.md#connections-and-context) was unsure whether a connection would pass content and wanted AI to act beyond its block; [P-03](sessions/P-03.md#ai-capabilities-and-output) expected AI to create text blocks. [P-01](sessions/P-01.md#reading-and-reusing-replies) found copying inconvenient; the [shared observations](sessions/README.md#shared-observations) retain ambiguous P-02/P-03 attribution without duplicating it. The [team-task results](#team-task-results) record Unaided context reuse.
 - **Recommendation:** Explain connection direction and show which blocks supply an AI block's context; make the limits of AI actions explicit and assess a direct reply-to-text transfer action before choosing whether to expand AI capabilities.
 - **Task issue:** None
 
-The earlier thematic draft proposed Major severity from the Assisted context-reuse result.
-The task outcome does not identify the amount or cause of every intervention, so this finding uses Minor until stronger evidence supports a higher severity.
+The earlier thematic draft relied on an incorrectly Assisted context-reuse classification.
+The corrected Unaided outcome retains the observed uncertainty and manual-transfer friction as Minor.
 Participant requests for automatic block creation are expectations, not evidence that such a feature was promised or that the LLM service provider failed.
 
 ### Finding 3
@@ -160,8 +163,8 @@ Participant requests for automatic block creation are expectations, not evidence
 Editing and selection controls were not sufficiently clear to participants.
 
 - **Severity:** Minor — preview/edit confusion and selection help were observed, but no substantial intervention attributable to these specific controls or loss of work is established.
-- **Tasks:** UT-01 Task 1; UT-01 P-01 received editing-related technical assistance. UT-01 P-02's Ctrl-selection observation is cross-task; the source does not identify its task.
-- **Evidence:** [P-01](sessions/P-01.md#editing-and-recovery) tried to edit while the side panel was in preview mode and did not recognize the mode; [P-02](sessions/P-02.md#block-interaction) needed help discovering Ctrl-based selection. [P-01's task results](sessions/P-01.md#task-results) confirm editing-related assistance during Task 1 without identifying which individual issue caused it.
+- **Tasks:** UT-01 Task 1 was completed unaided; P-01 reported editing friction. UT-01 P-02's Ctrl-selection observation is cross-task; the source does not identify its task.
+- **Evidence:** [P-01](sessions/P-01.md#editing-and-recovery) tried to edit while the side panel was in preview mode and did not recognize the mode; [P-02](sessions/P-02.md#block-interaction) needed help discovering Ctrl-based selection. [P-01's task results](sessions/P-01.md#task-results) record Task 1 as Unaided after the member's correction; participants' questions were answered, but they did not need assistance to complete the task themselves.
 - **Recommendation:** Make the active preview/edit mode and the action to switch modes visible; expose a short selection hint and check that participants can discover both controls without coaching.
 - **Task issue:** None
 
@@ -218,7 +221,7 @@ Participants asked for onboarding to explain how to use the board's features.
 
 - **Severity:** Minor — missing onboarding was reported and functionality questions occurred across tasks, but the evidence does not establish that an onboarding omission caused a specific task failure or substantial intervention.
 - **Tasks:** Cross-task feedback from the UT-01 Task 1–3 run; UT-01 P-02 explicitly requested onboarding, and the shared notes also record group feedback without identifying each contributor.
-- **Evidence:** [P-02's presentation and onboarding feedback](sessions/P-02.md#presentation-and-onboarding) explicitly requests onboarding; the [shared observations](sessions/README.md#shared-observations) also report missing onboarding. The [team-task results](#team-task-results) record functionality assistance on all three tasks.
+- **Evidence:** [P-02's presentation and onboarding feedback](sessions/P-02.md#presentation-and-onboarding) explicitly requests onboarding; the [shared observations](sessions/README.md#shared-observations) also report missing onboarding. The [team-task results](#team-task-results) record unaided completion on Tasks 1 and 2 and a discovery hint on Task 3.
 - **Recommendation:** Evaluate a short introduction to block types, selection, editing modes, context connections, and diagram creation, with guidance available again when needed; verify that it helps participants attempt the existing tasks without facilitator explanations.
 - **Task issue:** None
 
@@ -250,7 +253,7 @@ No new feature story is selected by this triage.
 | Finding | Severity and reason | Task issue or reason for no task | Planned sprint | Disposition or deferral reason |
 | ------- | ------------------- | ------------------------------- | -------------- | ------------------------------ |
 | [Finding 1](#finding-1) | Major: all three participants needed a substantial discovery hint in one team run. | [#405](https://github.com/WellMadeTeam/workspace-ai-03/issues/405), serving US-08 #44 AC-01 and AC-03, FR-012 and FR-020. | SPRINT-08 | Add a clearly labelled diagram entry point and guidance for putting the rendered picture on the board; require a separate unaided staging attempt before acceptance. |
-| [Finding 2](#finding-2) | Minor: context and capability uncertainty with assistance, without established substantial intervention attributable to this mismatch. | None: the requested capability expansion needs clarification; no confirmed defect in context transfer is established. | Unscheduled; review in SPRINT-09 planning. | Defer implementation behind diagram discovery; review direction/context explanations and reply-to-text transfer separately before expanding AI actions. |
+| [Finding 2](#finding-2) | Minor: context and capability uncertainty, without established substantial intervention attributable to this mismatch. | None: the requested capability expansion needs clarification; no confirmed defect in context transfer is established. | Unscheduled; review in SPRINT-09 planning. | Defer implementation behind diagram discovery; review direction/context explanations and reply-to-text transfer separately before expanding AI actions. |
 | [Finding 3](#finding-3) | Minor: preview/edit and selection confusion, without established substantial intervention or lost work. | None: no technical failure established; the exact control changes need review. | Unscheduled; review in SPRINT-09 planning. | Retain visible mode and selection hints as candidates; no implementation commitment this sprint. |
 | [Finding 4](#finding-4) | Minor: cramped areas and presentation friction, without attributable task failure or substantial intervention. | None: several distinct requests need separate scope decisions; export already has backlog story [US-13 #49](https://github.com/WellMadeTeam/workspace-ai-03/issues/49). | Unscheduled; review in SPRINT-09 planning. | Review reading/editing space and table rendering separately from language, customization, output blocks, and export; do not turn the group into one speculative fix. |
 | [Finding 5](#finding-5) | Minor: one participant's Delete expectation and undo request, without established work loss. | None: reproduce Delete with focus and selection state before calling it a defect; recovery already has backlog story [US-15 #202](https://github.com/WellMadeTeam/workspace-ai-03/issues/202). | Unscheduled; review in SPRINT-09 planning. | Defer a shortcut fix pending reproduction; consider undo separately from the reported shortcut. |
@@ -267,7 +270,7 @@ The original observations and attribution limits continue to apply.
 [#405](https://github.com/WellMadeTeam/workspace-ai-03/issues/405) is a High-priority Task in SPRINT-08, with `danmaninc` responsible and `hrrrsss` accountable and both assigned, following #386's ownership.
 Its description cites `docs/usability-tests/ut-01/results.md#finding-1` and the findings PR; its Story field names US-08 #44 AC-01 and AC-03, and its Requirements field links FR-012 and FR-020 on main.
 The findings in #402 must merge before acceptance of the fix.
-The task's recheck is new evidence: it must not rewrite the original assisted outcome or imply a new QR-06 verdict.
+The task's recheck is new evidence: it does not replace the original Task 3 Assisted outcome; the correction to Tasks 1 and 2 is a separate evidence interpretation.
 
 The [REL-08 plan](../../project-plan.md#rel-08) targets this fix only if its implementation and verification finish before release.
 At sprint close, [#392](https://github.com/WellMadeTeam/workspace-ai-03/issues/392) and [#393](https://github.com/WellMadeTeam/workspace-ai-03/issues/393) must check the landing state: include a landed fix in REL-08, or move the unfinished task to the SPRINT-09 milestone, retaining its priority, ownership fields, and matching assignees, and record the actual reason in the Week 08 report.
@@ -305,11 +308,11 @@ An event's presence is weaker than verified task-level correspondence.
 
 | Task | Observer evidence and expected event names | Observed coverage | Agreement or limitation |
 | --- | --- | --- | --- |
-| Task 1 | Shared assisted completion; planned events `board_opened`, `ai_block_created`, `query_submitted`, `reply_received`. | All four names occur within the reported window. | Consistent with board/AI activity at run level; does not establish the recorded ideas, selection, timing, task attribution, or absence of help. |
-| Task 2 | Shared assisted completion; planned `context_reuse_query_submitted`, `context_reuse_reply_received`, and `query_failed` when a query fails. | Both context-reuse names and `query_failed` occur within the reported window. | Supports occurrence of context-reuse activity in the selected export; does not identify which answer belonged to another member, pair a query with a reply, or assign the failure to this task. |
+| Task 1 | Shared unaided completion; planned events `board_opened`, `ai_block_created`, `query_submitted`, `reply_received`. | All four names occur within the reported window. | Consistent with board/AI activity at run level; does not establish the recorded ideas, selection, timing, task attribution, or absence of help. |
+| Task 2 | Shared unaided completion; planned `context_reuse_query_submitted`, `context_reuse_reply_received`, and `query_failed` when a query fails. | Both context-reuse names and `query_failed` occur within the reported window. | Supports occurrence of context-reuse activity in the selected export; does not identify which answer belonged to another member, pair a query with a reply, or assign the failure to this task. |
 | Task 3 | Shared assisted completion with a substantial discovery hint; planned `query_submitted` and `reply_received`. | Both names occur within the reported window. | These general events do not prove a diagram was rendered or shared; the completion/assistance classification comes from the team member's clarification. |
 
-The observations provide the reported Assisted outcomes and descriptions of help that telemetry does not record.
+The corrected observations provide Unaided outcomes for Tasks 1 and 2 and an Assisted outcome for Task 3; telemetry cannot distinguish answered functionality questions from assistance needed to accomplish a task.
 All three participant records count; the eligibility confirmation does not resolve the telemetry-attribution gaps.
 They do not supply the missing durations, individual switch counts, or detailed artifact end states.
 There is no control telemetry because no control run occurred; this is not an export failure.
@@ -332,8 +335,9 @@ Raw telemetry, private identifiers, and exact collection timestamps remain in th
   All recruitment criteria were confirmed by 2026-11-22; exact browsers remain unrecorded.
 - SEQ, task durations, tool switches and observation durations, and observer ease ratings are unavailable.
   The observed task outcomes and descriptions of help cannot replace those measurements.
-- The team confirmed Assisted completion retrospectively.
-  Detailed end-state artifacts and compliance with task time limits are not independently established by the supplied notes and questionnaires.
+- The member corrected Tasks 1 and 2 to Unaided on 2026-12-06; Task 3 remains Assisted.
+  Detailed end-state artifacts and exact durations are not independently established by the supplied notes and questionnaires.
+  The member confirmed the main-task end state within 30 minutes on 2026-12-06; compliance with the other task limits remains unverified.
 - The pre-test was omitted under [DEC-048](../../decisions.md#dec-048), leaving no expectations or detailed-familiarity baseline.
 - The fourth SUS statement used shortened wording; individual scores and the mean and median retain that instrument limitation.
 - Full pre-session verification was not repeated in SPRINT-08, and session events lacked the required study label.
@@ -353,25 +357,27 @@ Raw telemetry, private identifiers, and exact collection timestamps remain in th
    P-02 and P-03's feedback about shared context and working together does not establish a reduction in switching, and the messenger-use answer was not collected.
 2. **What difficulties occur when reusing queries and replies as context?**
    The notes describe uncertainty about connection direction and AI capabilities, along with copying friction.
-   The team member reported functionality assistance during the context-reuse task; the three participant notes describe the same team attempt.
+   The corrected context-reuse outcome is Unaided; the three participant notes describe the same team attempt.
 3. **Can participants complete the main task without help, and where is assistance needed?**
-   The only primary team run completed the main task with assistance: 1/1 reported completion and 0/1 unaided completion.
-   P-01 needed editing-related technical help, and all three participants asked functionality questions.
-   The team also received assistance during the other tasks, including a substantial hint for diagram discovery.
-   Missing durations prevent a claim of completion within the planned time limits.
+   The only primary team run completed the main task unaided: 1/1 reported completion and 1/1 unaided completion.
+   The team answered functionality questions, but participants did not need assistance to accomplish Tasks 1 and 2 themselves; this is the basis for the member's Unaided classification.
+   Task 3 required a substantial hint for diagram discovery.
+   The member confirmed main-task completion within 30 minutes; exact durations remain missing, and compliance with the other task limits is not established.
 
 ### Quality requirement and product response
 
-The [quality requirement testing plan](../../project-plan.md#quality-requirement-testing-plan) records QR-06 QRT-01 as `Fails`.
-The three-participant minimum is met, but the only primary shared-board run was Assisted, with U=0 and N=1, against [QR-06](../../quality-requirements/qr/QR-06.md#response-measure)'s fixed 100% unaided bar.
-The recorded assistance establishes failure of that bar even though elapsed time is missing; eligibility confirmation does not convert assistance into unaided completion.
+The [quality requirement testing plan](../../project-plan.md#quality-requirement-testing-plan) records QR-06 QRT-01 as `Passes` after the member's 2026-12-06 clarification of assistance and confirmation of the main-task end state within 30 minutes.
+The three-participant minimum and the corrected unaided outcome are established for one eligible primary shared-board run with no missing outcome.
+The [fixed QR-06 criterion](../../quality-requirements/qr/QR-06.md#response-measure) is met: U=1, N=1, U / N = 100%, three distinct representative participants, and no missing main-task outcomes.
+This verdict reviews the original SPRINT-08 run using retrospective member confirmation; it is not a new test execution or a reconstructed exact duration.
+Task 3's Assisted outcome is outside the main-task criterion, and the pass describes this tested team only.
 UT-01 is `Completed`, with the execution departures and missing measures explicit.
 [TOS-03](../../threshold-of-success.md#tos-03) is recorded as `Missed` on its evidence measure: the retained context-reuse board state is confirmed, but the required messenger-use answer was not collected.
 
 The [findings](#findings) identify diagram discoverability as Major and context/capability clarity, editing controls, result presentation and reuse, keyboard expectations, collaboration support, onboarding, and connection interactions as Minor.
 The [triage](#triage) selects diagram discovery in [#405](https://github.com/WellMadeTeam/workspace-ai-03/issues/405) for SPRINT-08 and defers the seven Minor recommendations pending review.
 The [fix and release handoff](#fix-and-release-handoff) records the release target and SPRINT-09 fallback; the fix remains open, with no landed implementation or successful recheck claimed.
-The full Sprint Review must cover these results, the failed quality requirement, the threshold evidence gap, approved triage, and next steps.
+The full Sprint Review must cover these results, the corrected quality assessment, the threshold evidence gap, approved triage, and next steps.
 The weekly report must disclose the five-person target shortfall, missing measures, instrumentation departures, and the pending review; it must not claim customer acceptance.
 
 ### Threshold of success

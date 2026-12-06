@@ -4,9 +4,11 @@
 
 | Test | Journey | Status | SPRINT-09 | SPRINT-10 |
 | --- | --- | --- | --- | --- |
-| [UAT-01](#uat-01) | Query on a shared board | Active | Awaiting review | Awaiting handoff |
-| [UAT-02](#uat-02) | Reuse a connected reply | Active | Awaiting review | Awaiting handoff |
-| [UAT-03](#uat-03) | Create and share a diagram | Active | Awaiting review | Awaiting handoff |
+| [UAT-01](#uat-01) | Query on a shared board | Active | [Not run: review cancelled](../reports/week-09/README.md#deviations) | [Not run: handoff cancelled](../reports/week-10/README.md#deviations) |
+| [UAT-02](#uat-02) | Reuse a connected reply | Active | [Not run: review cancelled](../reports/week-09/README.md#deviations) | [Not run: handoff cancelled](../reports/week-10/README.md#deviations) |
+| [UAT-03](#uat-03) | Create and share a diagram | Active | [Not run: review cancelled](../reports/week-09/README.md#deviations) | [Not run: handoff cancelled](../reports/week-10/README.md#deviations) |
+
+Neither review took place; there are no run rows or customer result decisions for these sessions.
 
 Use the test account for deployment access as specified in the private Moodle wrapper and open `<production-url>`.
 Open the same board link in two separate browser profiles to represent two test members.
