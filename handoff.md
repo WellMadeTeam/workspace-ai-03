@@ -6,7 +6,7 @@ No customer acceptance, rejection, handoff session, or customer-observed UAT res
 
 | Item | Status | Where it lives |
 | --- | --- | --- |
-| MVP and REL-10 | Final release publication, deployment, and tag protection not yet evidenced | [REL-10 record](docs/project-plan.md#rel-10); the latest published release at this snapshot is [v0.5.2](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.2). |
+| MVP and REL-10 | Published 6 December 2026; protected tag, product code frozen; deployment checked manually by danmaninc | [v0.5.3 release and tag](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3), [REL-10 record](docs/project-plan.md#rel-10), [CHANGELOG.md](CHANGELOG.md#053---2026-12-06), and [deployment confirmation](reports/week-10/deployment.md); product commit `bef9b88378345999fd74caf318f3b7bd8d34766c`. |
 | Repository | Public during grading; final closeout pending | [Product repository](https://github.com/WellMadeTeam/workspace-ai-03). |
 | Deployment instructions | Available | [docs/deployment.md](docs/deployment.md). |
 | Handoff UAT results | UAT-01, UAT-02, and UAT-03 Not run: meeting cancelled | [UAT index](docs/user-acceptance-tests.md#the-tests) and [missing-handoff declaration](reports/week-10/README.md#deviations); no tested build or result decisions. |
@@ -30,5 +30,7 @@ There is no recorded UAT failure or accepted workaround; the scripted journeys r
 Diagram discovery required a substantial facilitator hint in UT-01 Task 3; [UAT-03](docs/user-acceptance-tests.md#uat-03) describes the explicit diagram-sharing steps, but these have no customer acceptance verdict.
 The study has one team, no control condition, and missing measurements, so it does not establish a population success rate or reduced messenger use.
 
+REL-10 deployment was checked manually by danmaninc on 6 December 2026; no command transcript or individual API and core-task results were supplied.
+This deployment confirmation is separate from the missing customer UAT review.
 The university VM is reachable only from the university network and is due for shutdown under final submission closeout.
 The repository and release artifacts remain the route to the product after shutdown; deployment access, retention, and shutdown completion require the private wrapper's actual record.

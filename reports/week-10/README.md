@@ -1,7 +1,7 @@
 # Week 10 final report
 
 Workspace for AI Collaboration, WellMadeTeam (workspace-ai-03).
-Evidence snapshot: 6 December 2026; final release and submission closeout are still pending.
+Evidence snapshot: 6 December 2026, after REL-10 publication; final submission closeout remains separate.
 
 ## Summary
 
@@ -17,15 +17,18 @@ All three threshold goals retain their last supported Missed statuses.
 
 This is the final sprint; unfinished work remains open in the unscheduled product backlog.
 Actual velocity is 0 completed user-story points; the merged fixes are tasks.
-The final frozen MVP tag and commit are not yet established: the last published release is v0.5.2, and REL-10 publication, code freeze verification, final repository cleanup, and submission remain separate closeout work.
+REL-10 is published as v0.5.3 at final product commit `bef9b88378345999fd74caf318f3b7bd8d34766c`.
+Product code is frozen at the protected tag; final documentation, repository cleanup, and submission remain separate closeout work.
 No later product work is scheduled by this report.
 
 ## Handoff results
 
 The [handoff package](../../handoff.md) records the missing handoff, available materials, limitations, and outstanding transfer details.
 No SemVer tag or commit was tested at a Sprint 10 handoff because the meeting did not occur.
-The latest published release at this snapshot is [v0.5.2](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.2), commit `32b15b5eb21d5308b863a9d360896502873299a2`; this is the earlier REL-09 build, not a Sprint 10 UAT-tested build.
-The REL-10 tag, commit, and deployment evidence must be recorded by the release task before final submission.
+REL-10 was published on 6 December 2026 as [v0.5.3](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3), commit `bef9b88378345999fd74caf318f3b7bd8d34766c`.
+The tag is protected against updates and deletion, with no bypass actors, and product code is frozen.
+The [deployment record](deployment.md) confirms a manual check by danmaninc on 6 December; no command transcript or individual API and core-task results were supplied.
+The released and manually checked deployment has no customer-observed UAT outcome because the handoff did not occur.
 
 ## Threshold of success results
 
@@ -42,17 +45,17 @@ The cancelled handoff supplies no new threshold evidence; correcting task assist
 
 | Deliverable | Evidence |
 | --- | --- |
-| Sprint plan and velocity | [docs/project-plan.md#sprint-10](../../docs/project-plan.md#sprint-10); Part 1 planning and README changes are in [PR #479](https://github.com/WellMadeTeam/workspace-ai-03/pull/479), still awaiting merge at this snapshot. |
+| Sprint plan and velocity | [docs/project-plan.md#sprint-10](../../docs/project-plan.md#sprint-10); Part 1 planning and README changes merged in [PR #479](https://github.com/WellMadeTeam/workspace-ai-03/pull/479). |
 | UAT re-run | [docs/user-acceptance-tests.md](../../docs/user-acceptance-tests.md) and the [missing-handoff declaration](#deviations). |
-| REL-10 | [docs/project-plan.md#rel-10](../../docs/project-plan.md#rel-10); publication, protected tag, deployment, and released changelog evidence are pending [release task #473](https://github.com/WellMadeTeam/workspace-ai-03/issues/473). |
-| Project reflection | `reports/week-10/reflection.md` is pending [#476](https://github.com/WellMadeTeam/workspace-ai-03/issues/476); link the completed artifact before final submission. |
-| User-facing README | [README.md](../../README.md); the product-user rewrite is in [PR #479](https://github.com/WellMadeTeam/workspace-ai-03/pull/479). |
+| REL-10 | [docs/project-plan.md#rel-10](../../docs/project-plan.md#rel-10); [v0.5.3 release and tag](https://github.com/WellMadeTeam/workspace-ai-03/releases/tag/v0.5.3), [CHANGELOG.md#053---2026-12-06](../../CHANGELOG.md#053---2026-12-06), and [reports/week-10/deployment.md](deployment.md); completed in [PR #484](https://github.com/WellMadeTeam/workspace-ai-03/pull/484). |
+| Project reflection | [reports/week-10/reflection.md](https://github.com/WellMadeTeam/workspace-ai-03/blob/d50f179fb07332b722937a25da7d8004a846f0ce/reports/week-10/reflection.md), prepared in [PR #487](https://github.com/WellMadeTeam/workspace-ai-03/pull/487); merge separately before final submission. |
+| User-facing README | [README.md](../../README.md); the product-user rewrite merged in [PR #479](https://github.com/WellMadeTeam/workspace-ai-03/pull/479). |
 | Final repository state | [Sprint milestones](https://github.com/WellMadeTeam/workspace-ai-03/milestones), [open issues](https://github.com/WellMadeTeam/workspace-ai-03/issues?q=is%3Aissue%20is%3Aopen), and [pull requests](https://github.com/WellMadeTeam/workspace-ai-03/pulls); final cleanup remains with [#477](https://github.com/WellMadeTeam/workspace-ai-03/issues/477), and open PRs and milestones remain at this snapshot. |
-| Meeting script | `reports/week-10/meeting-script.md` is handled in [#481](https://github.com/WellMadeTeam/workspace-ai-03/issues/481); no completed script is present in this checkout. |
+| Meeting script | [reports/week-10/meeting-script.md](https://github.com/WellMadeTeam/workspace-ai-03/blob/17426257df07cd272a99b35a5710131fe1f92718/reports/week-10/meeting-script.md), prepared in [PR #486](https://github.com/WellMadeTeam/workspace-ai-03/pull/486); the meeting was cancelled. |
 | Meeting report | [Missing-handoff declaration](#deviations); no customer meeting took place. |
 | Meeting transcript | [Transcript-absence reason](#deviations); the meeting was cancelled. |
-| Sprint retrospective | `reports/week-10/sprint-retrospective.md` is a separate deliverable; its completion and link remain required before submission. |
-| AI usage | `reports/week-10/ai-usage.md` is handled separately in [PR #480](https://github.com/WellMadeTeam/workspace-ai-03/pull/480). |
+| Sprint retrospective | [reports/week-10/sprint-retrospective.md](https://github.com/WellMadeTeam/workspace-ai-03/blob/a31a993baf4a4454809a09c72f4b567e1e2053dd/reports/week-10/sprint-retrospective.md), drafted separately in [PR #488](https://github.com/WellMadeTeam/workspace-ai-03/pull/488); finalization and merge remain with that task. |
+| AI usage | [reports/week-10/ai-usage.md](https://github.com/WellMadeTeam/workspace-ai-03/blob/73db659b82ed9ed11e022f3b12141769ad979c66/reports/week-10/ai-usage.md) is handled separately in [PR #480](https://github.com/WellMadeTeam/workspace-ai-03/pull/480). |
 | Merged product work | [Polling PR #469](https://github.com/WellMadeTeam/workspace-ai-03/pull/469) and [use-case diagram PR #471](https://github.com/WellMadeTeam/workspace-ai-03/pull/471). |
 | Repository workflows | [Links](https://github.com/WellMadeTeam/workspace-ai-03/actions/workflows/lychee.yml?query=branch%3Amain), [Markdown](https://github.com/WellMadeTeam/workspace-ai-03/actions/workflows/markdown.yml?query=branch%3Amain), [workflow lint](https://github.com/WellMadeTeam/workspace-ai-03/actions/workflows/actionlint.yml?query=branch%3Amain), [product CI](https://github.com/WellMadeTeam/workspace-ai-03/actions/workflows/product-code.yml?query=branch%3Amain), and [documentation](https://github.com/WellMadeTeam/workspace-ai-03/actions/workflows/docs.yml?query=branch%3Amain); final snapshot checks are not yet verified. |
 
@@ -60,10 +63,10 @@ The cancelled handoff supplies no new threshold evidence; correcting task assist
 
 | GitHub username | Evidence at this snapshot |
 | --- | --- |
-| @danmaninc | [Polling fix #469](https://github.com/WellMadeTeam/workspace-ai-03/pull/469), [diagram fix #471](https://github.com/WellMadeTeam/workspace-ai-03/pull/471), and preparation of this handoff record and final report. |
-| @hrrrsss | Approved [diagram fix #471](https://github.com/WellMadeTeam/workspace-ai-03/pull/471); assigned to [handoff coordination #474](https://github.com/WellMadeTeam/workspace-ai-03/issues/474); the meeting was cancelled, and assignment alone is not completed-work evidence. |
-| @Kamil116 | Assigned to [release #473](https://github.com/WellMadeTeam/workspace-ai-03/issues/473) and [meeting script #481](https://github.com/WellMadeTeam/workspace-ai-03/issues/481); completion is not yet evidenced here. |
-| @AntonChulakov | Assigned to [project reflection #476](https://github.com/WellMadeTeam/workspace-ai-03/issues/476); completion is not yet evidenced here. |
+| @danmaninc | [Polling fix #469](https://github.com/WellMadeTeam/workspace-ai-03/pull/469), [diagram fix #471](https://github.com/WellMadeTeam/workspace-ai-03/pull/471), [REL-10 publication and evidence #484](https://github.com/WellMadeTeam/workspace-ai-03/pull/484), and preparation of this handoff record and final report. |
+| @hrrrsss | Approved [diagram fix #471](https://github.com/WellMadeTeam/workspace-ai-03/pull/471) and [REL-10 #484](https://github.com/WellMadeTeam/workspace-ai-03/pull/484); assigned to [handoff coordination #474](https://github.com/WellMadeTeam/workspace-ai-03/issues/474); the meeting was cancelled, and assignment alone is not completed-work evidence. |
+| @Kamil116 | Assigned to [release #473](https://github.com/WellMadeTeam/workspace-ai-03/issues/473), now completed in [PR #484](https://github.com/WellMadeTeam/workspace-ai-03/pull/484), and [meeting script #481](https://github.com/WellMadeTeam/workspace-ai-03/issues/481); assignment alone does not establish individual contribution. |
+| @AntonChulakov | Assigned to [project reflection #476](https://github.com/WellMadeTeam/workspace-ai-03/issues/476); the prepared reflection is linked in Coverage, with its merge handled separately. |
 
 ## Deviations
 
@@ -79,7 +82,9 @@ The Sprint 10 cancellation did not resolve that deferred review or its outstandi
 
 Final report preparation is occurring on the 6 December deadline day, leaving a compressed window for remaining artifacts, release evidence, checks, merges, and Moodle upload before 23:59.
 No deadline-day handoff occurred.
-REL-10, reflection, retrospective, AI usage, final frozen snapshot, data-deletion confirmation, and VM shutdown remain dependent on the separate responsible work; this report does not certify their completion.
+REL-10 publication, protected tag, code freeze, and manual deployment check are recorded.
+Reflection, retrospective, and AI usage are linked to their separately prepared artifacts; their finalization and merges, final repository snapshot, private confirmations, and VM shutdown remain with the responsible closeout work.
+The handoff records private usability-data deletion before the Submission 10 deadline; the dated private confirmation belongs in the Moodle wrapper.
 
 The member corrected the earlier UT-01 interpretation on 2026-12-06: Tasks 1 and 2 were Unaided, while Task 3 was Assisted.
 The team answered participants' questions, but participants did not need assistance to accomplish Tasks 1 and 2 themselves.
@@ -91,4 +96,5 @@ Exact task durations remain unrecorded, and no time values have been reconstruct
 
 This report, the handoff package, and the maintained public evidence contain sanitized material only.
 No real participant identities, raw usability data, recordings, university emails, deployment addresses, or credentials are included.
-Private handoff values and the actual dated deletion and VM shutdown confirmations belong in the Week 10 Moodle wrapper, For customer; their completion is not claimed here.
+Private handoff values and dated deletion and VM shutdown confirmations belong in the Week 10 Moodle wrapper, For customer.
+The handoff records deletion before the deadline; VM shutdown completion is not claimed here.

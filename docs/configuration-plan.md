@@ -383,6 +383,7 @@ Weekly reporting and evidence process.
 - **Purpose:** Preserve each week's work, meeting evidence, retrospective, and AI disclosure as an indexed submission; without it, later readers cannot distinguish what was demonstrated from what was only planned.
 - **Owner:** The member accountable for that week's report, with members supplying their evidence and AI disclosures.
 - **Where:** `reports/week-NN/README.md` is each week's public entry point; the existing `reports/week-07/README.md` is an instance of this process.
+  The root README's `Course information` section links `reports/week-10/README.md`, which starts as a headings-only placeholder and is completed as the final report from the available handoff evidence.
 - **Connections:** `reads` [CFG-22](#cfg-22): the report compares the sprint's intended scope with evidenced outcomes; losing that reference hides deferred work.
   `cites` maintained documents through [CFG-18](#cfg-18) and the week's supporting artifacts: missing evidence links leave reported completion unverifiable.
   `produces` the public evidence read by [CFG-03](#cfg-03): rewriting an ended week's report changes the historical basis for its release.
