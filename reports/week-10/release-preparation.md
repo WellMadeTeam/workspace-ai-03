@@ -8,7 +8,7 @@ A draft GitHub release holds the upgrade note until the changelog merges; it doe
 
 - **Protected tag and release title:** [`v0.5.3`](https://github.com/WellMadeTeam/workspace-ai-03/tree/v0.5.3), a patch after `v0.5.2` for the two included fixes.
 - **Inspected main commit:** [`bef9b88378345999fd74caf318f3b7bd8d34766c`](https://github.com/WellMadeTeam/workspace-ai-03/commit/bef9b88378345999fd74caf318f3b7bd8d34766c).
-- **Release body:** [release-notes.md](release-notes.md), ready for `gh release create --notes-file` after confirming the publication date and changelog anchor.
+- **Release body:** [release-notes.md](release-notes.md), prepared for the draft GitHub release; confirm the publication date and changelog anchor before publishing it.
 
 The final MVP designation does not require changing the team's existing pre-1.0 version series.
 The tag was unused before creation and now identifies the final product commit on `main`.
