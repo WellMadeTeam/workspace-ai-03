@@ -383,6 +383,7 @@ Weekly reporting and evidence process.
 - **Purpose:** Preserve each week's work, meeting evidence, retrospective, and AI disclosure as an indexed submission; without it, later readers cannot distinguish what was demonstrated from what was only planned.
 - **Owner:** The member accountable for that week's report, with members supplying their evidence and AI disclosures.
 - **Where:** `reports/week-NN/README.md` is each week's public entry point; the existing `reports/week-07/README.md` is an instance of this process.
+  The root README's `Course information` section links `reports/week-10/README.md`, which starts as a headings-only placeholder and is completed as the final report from the available handoff evidence.
 - **Connections:** `reads` [CFG-22](#cfg-22): the report compares the sprint's intended scope with evidenced outcomes; losing that reference hides deferred work.
   `cites` maintained documents through [CFG-18](#cfg-18) and the week's supporting artifacts: missing evidence links leave reported completion unverifiable.
   `produces` the public evidence read by [CFG-03](#cfg-03): rewriting an ended week's report changes the historical basis for its release.
@@ -396,7 +397,8 @@ User acceptance test record.
 - **Type:** artifact
 - **Purpose:** Keep the customer journeys repeatable across releases and trace each verdict to the deployed build.
 - **Owner:** The members responsible for the customer review and handoff.
-- **Where:** [User acceptance tests](user-acceptance-tests.md).
+- **Where:** [User acceptance tests](user-acceptance-tests.md) and the root [handoff package](../handoff.md).
 - **Connections:** `reads` the meeting evidence from [CFG-26](#cfg-26) to identify who ran each test and what the customer observed.
   Missing evidence leaves the recorded verdict unverifiable.
+  `cites` the root handoff package and [final report](../reports/week-10/README.md#deviations): a cancelled review is declared there without fabricated UAT run rows or customer decisions.
 - **What good looks like:** Record the runner, build, outcome and decision for each run under the [user acceptance test requirements](https://github.com/inno-itpd/itpd/blob/main/requirements/user-acceptance-tests-requirements.md).
