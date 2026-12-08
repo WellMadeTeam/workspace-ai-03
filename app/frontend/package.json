@@ -35,7 +35,7 @@
         "@vitejs/plugin-react": "^6.2.1",
         "jsdom": "^31.0.1",
         "oxfmt": "0.79.0",
-        "oxlint": "^1.93.0",
+        "oxlint": "^1.96.0",
         "steiger": "^0.10.0",
         "typescript": "~7.0.2",
         "vite": "^8.4.0",
